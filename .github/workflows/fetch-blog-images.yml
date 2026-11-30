@@ -1,0 +1,31 @@
+name: fetch-blog-images
+on:
+  push:
+    paths:
+      - .github/workflows/fetch-blog-images.yml
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download exported images
+        run: |
+          set -e
+          mkdir -p images/blog
+          curl -fsSL -o images/blog/ice-melt-safe-for-concrete-toronto-hero.jpg 'https://export-download.canva.com/JjeHA/DAHbvGJjeHA/-1/0/0030-6722146243368692382.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261130%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261130T011940Z&X-Amz-Expires=44450&X-Amz-Signature=15d5269880dd8c92b7bc99880bfa0fc22bea4e0b2a6e1b1511546ed1015aaa3c&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Mon%2C%2030%20Nov%202026%2013%3A40%3A30%20GMT'
+          curl -fsSL -o images/blog/salt-scaled-concrete-step-spalling-closeup-gta.jpg 'https://export-download.canva.com/JjeHA/DAHbvGJjeHA/-1/0/0031-6722146243368692382.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261129%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261129T184022Z&X-Amz-Expires=71665&X-Amz-Signature=47c5507c8f6a1d319b2f405c5be35da08165eec6cad0c257135594e003e6da86&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Mon%2C%2030%20Nov%202026%2014%3A34%3A47%20GMT'
+          curl -fsSL -o images/blog/sand-grit-bucket-concrete-porch-winter-toronto.jpg 'https://export-download.canva.com/JjeHA/DAHbvGJjeHA/-1/0/0032-6722146243368692382.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261129%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261129T232509Z&X-Amz-Expires=53470&X-Amz-Signature=0eebdb9677e8dcc99b7c6945b48731b418407639d45d4741788c6507b0cc7d4f&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Mon%2C%2030%20Nov%202026%2014%3A16%3A19%20GMT'
+          curl -fsSL -o images/blog/sealed-concrete-driveway-meltwater-beading-mississauga.jpg 'https://export-download.canva.com/JjeHA/DAHbvGJjeHA/-1/0/0033-6722146243368692382.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261130%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261130T011427Z&X-Amz-Expires=46593&X-Amz-Signature=e5bf7dd09d727f3bca7570ef5b9ad0fa0c6f5dd5c5e1f4063361f170573e3d9c&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Mon%2C%2030%20Nov%202026%2014%3A11%3A00%20GMT'
+          for f in ice-melt-safe-for-concrete-toronto-hero salt-scaled-concrete-step-spalling-closeup-gta sand-grit-bucket-concrete-porch-winter-toronto sealed-concrete-driveway-meltwater-beading-mississauga; do
+            file "images/blog/$f.jpg" | grep -q 'JPEG image data' || { echo "NOT JPEG: $f"; exit 1; }
+          done
+          ls -la images/blog/ice-melt-safe-for-concrete-toronto-hero.jpg images/blog/salt-scaled-concrete-step-spalling-closeup-gta.jpg images/blog/sand-grit-bucket-concrete-porch-winter-toronto.jpg images/blog/sealed-concrete-driveway-meltwater-beading-mississauga.jpg
+      - name: Commit images
+        run: |
+          git config user.name "hunchoalex57-creator"
+          git config user.email "hunchoalex57@gmail.com"
+          git add images/blog/ice-melt-safe-for-concrete-toronto-hero.jpg images/blog/salt-scaled-concrete-step-spalling-closeup-gta.jpg images/blog/sand-grit-bucket-concrete-porch-winter-toronto.jpg images/blog/sealed-concrete-driveway-meltwater-beading-mississauga.jpg
+          git commit -m "Add blog images for ice-melt-safe-for-concrete-toronto"
+          git push
