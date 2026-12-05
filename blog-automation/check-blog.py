@@ -13,7 +13,15 @@ bitten this site before:
   * manifest categories that do not match a filter on blog/index.html
   * internal links (href/src) to files that do not exist, in every HTML page
   * manifest heroImage URLs on artisancoat.ca that point to missing files
+  * SEO/template rules on every post: title 50-60 chars, meta description
+    140-160 chars, FAQPage JSON-LD questions that are not visible on the page,
+    hot-linked (http) images, footer year, missing Article JSON-LD,
+    fewer than 2 Keep Reading cards
+  * WebP derivatives, <picture> tags, blog-index <noscript> list and the
+    "From the Blog" teaser blocks being out of date (delegated to the sibling
+    scripts in this folder)
 """
+import datetime, html as htmlmod, subprocess
 import json, os, re, sys
 from urllib.parse import unquote
 
@@ -82,6 +90,64 @@ for d, _, fs in os.walk(ROOT):
         for m in re.finditer(r'https://artisancoat\.ca/([^"\s#?]+\.html)', html):
             if not os.path.exists(os.path.join(ROOT, m.group(1))):
                 problems.append(f'broken absolute link in {rel(fp)}: {m.group(0)}')
+
+# --- per-post SEO / template rules ------------------------------------------
+YEAR = str(datetime.date.today().year)
+def unesc(t): return htmlmod.unescape(t).replace('\u2019', "'")
+for s in live:
+    fp = os.path.join(ROOT, 'blog', s + '.html')
+    h = open(fp, encoding='utf-8').read()
+    m = re.search(r'<title>(.*?)</title>', h, re.S)
+    title = unesc(m.group(1).strip()) if m else ''
+    if not 50 <= len(title) <= 60:
+        problems.append(f'blog/{s}.html: title tag is {len(title)} chars (want 50-60)')
+    m = re.search(r'<meta name="description" content="([^"]*)"', h)
+    desc = unesc(m.group(1)) if m else ''
+    if not 140 <= len(desc) <= 160:
+        problems.append(f'blog/{s}.html: meta description is {len(desc)} chars (want 140-160)')
+    if not re.search(r'<h1[\s>]', h):
+        problems.append(f'blog/{s}.html: no <h1>')
+    c = re.search(r'rel="canonical" href="([^"]+)"', h)
+    if not c or not c.group(1).endswith(f'/blog/{s}.html'):
+        problems.append(f'blog/{s}.html: canonical missing or wrong')
+    scripts = re.findall(r'<script type="application/ld\+json">(.*?)</script>', h, re.S)
+    types = []
+    body = re.sub(r'<script type="application/ld\+json">.*?</script>', '', h, flags=re.S)
+    body_n = unesc(re.sub(r'<[^>]+>', ' ', body))
+    for sc in scripts:
+        try:
+            d = json.loads(sc)
+        except Exception as e:
+            problems.append(f'blog/{s}.html: invalid JSON-LD ({e})'); continue
+        types.append(d.get('@type'))
+        if d.get('@type') == 'FAQPage':
+            for q in d.get('mainEntity', []):
+                if unesc(q.get('name', '')) not in body_n:
+                    problems.append(f'blog/{s}.html: FAQ question not visible on page: {q.get("name","")[:60]}')
+    if not ({'Article', 'BlogPosting', 'NewsArticle'} & set(types)):
+        problems.append(f'blog/{s}.html: no Article JSON-LD')
+    for m in re.finditer(r'<img[^>]+src="(https?://[^"]+)"', h):
+        if 'artisancoat.ca' not in m.group(1):
+            problems.append(f'blog/{s}.html: hot-linked image {m.group(1)[:70]}')
+    y = re.search(r'©\s*(\d{4})', h)
+    if y and y.group(1) != YEAR:
+        problems.append(f'blog/{s}.html: footer year {y.group(1)} (today is {YEAR})')
+    if len(re.findall(r'class="related-card"', h)) < 2:
+        problems.append(f'blog/{s}.html: fewer than 2 Keep Reading cards')
+
+# --- derived files kept by sibling scripts ---------------------------------
+HERE = os.path.dirname(os.path.abspath(__file__))
+for script in ('webp_images.py', 'picture_tags.py', 'blog_noscript.py', 'blog_teasers.py'):
+    r = subprocess.run([sys.executable, '-I', os.path.join(HERE, script), '--check'],
+                       capture_output=True, text=True)
+    if r.returncode != 0:
+        out = (r.stdout + r.stderr).strip().splitlines()
+        problems.append(f'{script} --check failed: ' + (out[0] if out else 'no output') +
+                        f'  (fix: python3 blog-automation/{script})')
+for p in posts:
+    ci = p.get('cardImage', '')
+    if not ci.startswith('https://artisancoat.ca/') or not os.path.exists(os.path.join(ROOT, ci[len('https://artisancoat.ca/'):])):
+        problems.append(f'cardImage missing for {p["slug"]} (run blog-automation/webp_images.py)')
 
 if problems:
     print(f'{len(problems)} problem(s):')

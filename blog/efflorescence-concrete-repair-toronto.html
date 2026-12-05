@@ -361,6 +361,11 @@
     }
     .article-cta-btns { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
 
+    /* FAQ */
+    .faq-block { border: 1px solid var(--border); border-radius: 4px; padding: 18px 22px; margin-bottom: 14px; }
+    .faq-block h3 { margin: 0 0 10px !important; font-size: 1.15rem !important; }
+    .faq-block p { margin: 0 !important; }
+
     /* ── LIGHT THEME ─────────────────────────────────────────── */
     main { background: #faf9f7 !important; }
     .article-body { color: #2c2826; }
@@ -386,6 +391,7 @@
     .related-card { background: #fff !important; border-color: #e0dbd0 !important; }
     .related-card-title { color: #111 !important; }
     .article-img-block figcaption { background: #f0ebe2 !important; border-top-color: #e5e0d6 !important; color: #999 !important; }
+    .faq-block { border-color: #e5e0d6 !important; background: #fff !important; }
   </style></head>
 <body>
 
@@ -435,7 +441,7 @@
 </header>
 
 <figure class="article-featured-img-wrap">
-  <img class="article-featured-img" src="../images/blog/efflorescence-concrete-repair-toronto-hero.jpg" alt="White efflorescence blooming along the lower section of a poured concrete basement foundation wall in an older Toronto home" width="1536" height="1024" loading="eager">
+  <picture><source type="image/webp" sizes="100vw" srcset="../images/blog/efflorescence-concrete-repair-toronto-hero-800.webp 800w, ../images/blog/efflorescence-concrete-repair-toronto-hero.webp 1536w"><img class="article-featured-img" src="../images/blog/efflorescence-concrete-repair-toronto-hero.jpg" alt="White efflorescence blooming along the lower section of a poured concrete basement foundation wall in an older Toronto home" width="1536" height="1024" loading="eager"></picture>
 </figure>
 
 <main style="background: #faf9f7;">
@@ -469,7 +475,7 @@
       </div>
 
       <figure class="article-img-block">
-        <img src="../images/blog/efflorescence-concrete-porch-wall-winter-scarborough.jpg" alt="Frozen meltwater and salt streaks running from a crack down the concrete cheek wall of a front porch on a brick Scarborough home in early winter, GTA" width="1200" height="800" loading="lazy">
+        <picture><source type="image/webp" srcset="../images/blog/efflorescence-concrete-porch-wall-winter-scarborough.webp"><img src="../images/blog/efflorescence-concrete-porch-wall-winter-scarborough.jpg" alt="Frozen meltwater and salt streaks running from a crack down the concrete cheek wall of a front porch on a brick Scarborough home in early winter, GTA" width="1200" height="800" loading="lazy"></picture>
         <figcaption>Water tracking through a crack and down a porch cheek wall. In winter it freezes on the way out; on the next mild day it leaves the salt behind.</figcaption>
       </figure>
 
@@ -501,7 +507,7 @@
       </div>
 
       <figure class="article-img-block">
-        <img src="../images/blog/brushing-efflorescence-off-garage-floor-toronto.jpg" alt="Gloved hands dry-brushing white efflorescence off a grey concrete garage floor near the door in a Toronto home" width="1200" height="800" loading="lazy">
+        <picture><source type="image/webp" srcset="../images/blog/brushing-efflorescence-off-garage-floor-toronto.webp"><img src="../images/blog/brushing-efflorescence-off-garage-floor-toronto.jpg" alt="Gloved hands dry-brushing white efflorescence off a grey concrete garage floor near the door in a Toronto home" width="1200" height="800" loading="lazy"></picture>
         <figcaption>Dry brushing first. Water and acid come later, and only once the surface has had a chance to dry out.</figcaption>
       </figure>
 
@@ -529,7 +535,7 @@
       <p>Resurfacing a sound slab still comes in 40&ndash;60% below replacement, and for efflorescence that is usually the right end of the table. A porch or set of steps that blooms and scales every winter but is structurally solid gets cleaned, cracks sealed, spalls rebuilt and a <a href="../jewelstone.html">Jewelstone overlay</a> with a frost-resistant sealer on top. Our <a href="how-much-does-concrete-resurfacing-cost-toronto.html">resurfacing cost guide</a> breaks those numbers down further.</p>
 
       <figure class="article-img-block">
-        <img src="../images/blog/efflorescence-salt-crystals-concrete-texture-closeup-gta.jpg" alt="Close-up texture of white efflorescence salt crystals on grey concrete with a hairline crack, GTA" width="1200" height="800" loading="lazy">
+        <picture><source type="image/webp" srcset="../images/blog/efflorescence-salt-crystals-concrete-texture-closeup-gta.webp"><img src="../images/blog/efflorescence-salt-crystals-concrete-texture-closeup-gta.jpg" alt="Close-up texture of white efflorescence salt crystals on grey concrete with a hairline crack, GTA" width="1200" height="800" loading="lazy"></picture>
         <figcaption>Up close, efflorescence is a crust of fine crystals. When they form just under the surface instead of on it, the concrete starts to flake.</figcaption>
       </figure>
 
@@ -566,6 +572,21 @@
           <a href="" onclick="Calendly.initPopupWidget({url:'https://calendly.com/artisancoat'});return false;" class="sidebar-cta sidebar-cta-gold" style="display:inline-block;">Book Free Assessment</a>
           <a href="https://wa.me/14168898273?text=Hi!%20I%20have%20efflorescence%20on%20my%20concrete%20and%20would%20like%20it%20assessed." target="_blank" rel="noopener" class="sidebar-cta sidebar-cta-wa" style="display:inline-block; margin-top:0;">&#128172; WhatsApp a Photo</a>
         </div>
+      </div>
+
+      <h2>Common Questions</h2>
+
+      <div class="faq-block">
+        <h3>Is efflorescence on concrete harmful?</h3>
+        <p>The white powder itself is harmless: it is mineral salt left behind when water evaporates from the concrete. What it tells you is that water is moving through the slab or wall, and that is the real problem. On exterior concrete in Toronto that same water freezes in winter and causes scaling and spalling, and on a basement wall it points to moisture that can damage finishes and encourage mould. Treat efflorescence as a warning sign rather than a stain.</p>
+      </div>
+      <div class="faq-block">
+        <h3>How do I remove efflorescence from concrete?</h3>
+        <p>Start dry: a stiff nylon brush and a shop vacuum remove fresh, powdery efflorescence without adding water. For harder deposits, scrub with a solution of one part white vinegar to four or five parts water, rinse lightly and let it dry fully. Only heavy, crusted deposits need a diluted masonry acid, and that should be done with protection, neutralized afterward and never on a damp slab. Do not seal the concrete until the surface has been dry and bloom-free for a couple of weeks.</p>
+      </div>
+      <div class="faq-block">
+        <h3>Why does efflorescence keep coming back?</h3>
+        <p>Because the cleaning removed the salt but not the water that carries it. Efflorescence needs three things: soluble salts in the concrete or the soil, water moving through the material, and a surface where that water can evaporate. In the GTA the water usually comes from snowmelt and de-icing salt on exterior slabs, or from grading, downspouts and window wells that push groundwater against a basement wall. Stop the water with drainage fixes, crack repair and a breathable penetrating sealer and the bloom stops.</p>
       </div>
 
       <h2>Where We Work</h2>

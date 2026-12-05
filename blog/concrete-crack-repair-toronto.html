@@ -361,6 +361,11 @@
     }
     .article-cta-btns { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
 
+    /* FAQ */
+    .faq-block { border: 1px solid var(--border); border-radius: 4px; padding: 18px 22px; margin-bottom: 14px; }
+    .faq-block h3 { margin: 0 0 10px !important; font-size: 1.15rem !important; }
+    .faq-block p { margin: 0 !important; }
+
     /* ── LIGHT THEME ─────────────────────────────────────────── */
     main { background: #faf9f7 !important; }
     .article-body { color: #2c2826; }
@@ -386,6 +391,7 @@
     .related-card { background: #fff !important; border-color: #e0dbd0 !important; }
     .related-card-title { color: #111 !important; }
     .article-img-block figcaption { background: #f0ebe2 !important; border-top-color: #e5e0d6 !important; color: #999 !important; }
+    .faq-block { border-color: #e5e0d6 !important; background: #fff !important; }
   </style></head>
 <body>
 
@@ -436,7 +442,7 @@
 </header>
 
 <figure class="article-featured-img-wrap">
-  <img class="article-featured-img" src="../images/blog/concrete-crack-repair-toronto-hero.jpg" alt="Concrete crack repair in Toronto: a routed driveway crack being filled with grey polyurethane sealant from a caulking gun in November" width="1536" height="1024" loading="eager">
+  <picture><source type="image/webp" sizes="100vw" srcset="../images/blog/concrete-crack-repair-toronto-hero-800.webp 800w, ../images/blog/concrete-crack-repair-toronto-hero.webp 1536w"><img class="article-featured-img" src="../images/blog/concrete-crack-repair-toronto-hero.jpg" alt="Concrete crack repair in Toronto: a routed driveway crack being filled with grey polyurethane sealant from a caulking gun in November" width="1536" height="1024" loading="eager"></picture>
 </figure>
 
 <main style="background: #faf9f7;">
@@ -472,7 +478,7 @@
       <p>Driveway coatings and porch paints advertise &ldquo;fills hairline cracks.&rdquo; They fill the top of the crack and leave the rest open; the film bridges the gap until the first frost, then splits along the same line. The fix starts with stripping the coating, which is why we <a href="failed-concrete-coating-repair-gta.html">wrote a whole case study</a> on it.</p>
 
       <figure class="article-img-block">
-        <img src="../images/blog/failed-concrete-crack-filler-peeling-texture-gta.jpg" alt="Close-up of failed hardware-store crack filler shrinking and peeling out of a concrete crack with spalled edges on a GTA slab" width="1200" height="800" loading="lazy">
+        <picture><source type="image/webp" srcset="../images/blog/failed-concrete-crack-filler-peeling-texture-gta.webp"><img src="../images/blog/failed-concrete-crack-filler-peeling-texture-gta.jpg" alt="Close-up of failed hardware-store crack filler shrinking and peeling out of a concrete crack with spalled edges on a GTA slab" width="1200" height="800" loading="lazy"></picture>
         <figcaption>Filler bonded to dust instead of concrete: it shrinks, splits and lets water back in behind it.</figcaption>
       </figure>
 
@@ -486,7 +492,7 @@
       <p>The workhorse repair for hairline and narrow cracks on driveways, walkways, patios and garage floors. The crack is chased with a diamond blade into a clean groove, typically 1/4 inch wide and deep, so the sealant has fresh concrete to bond to. The groove is vacuumed out, a backer rod goes in on deeper cracks, and a self-levelling polyurethane sealant fills it flush. Polyurethane stays flexible well below freezing, so when the slab moves the joint stretches instead of tearing. Done right, this lasts 7&ndash;10 years in GTA conditions.</p>
 
       <figure class="article-img-block">
-        <img src="../images/blog/concrete-crack-routing-diamond-blade-mississauga.jpg" alt="Diamond blade grinder with dust shroud routing a crack into a clean groove on a concrete patio slab in Mississauga before sealing" width="1200" height="800" loading="lazy">
+        <picture><source type="image/webp" srcset="../images/blog/concrete-crack-routing-diamond-blade-mississauga.webp"><img src="../images/blog/concrete-crack-routing-diamond-blade-mississauga.jpg" alt="Diamond blade grinder with dust shroud routing a crack into a clean groove on a concrete patio slab in Mississauga before sealing" width="1200" height="800" loading="lazy"></picture>
         <figcaption>Routing opens the crack to clean concrete so the sealant bonds to the slab, not to the dust in it.</figcaption>
       </figure>
 
@@ -530,7 +536,7 @@
       <p>The pattern in that table is the whole argument. A routed and sealed crack costs a few hundred dollars and keeps water out for most of a decade. Left open or hidden under filler, the same crack becomes a spalled edge rebuild, then a <a href="../driveway-resurfacing-toronto.html">full driveway resurfacing</a>, and if the base goes, a re-pour. Every rung up that ladder costs five to ten times the one before. For the resurfacing numbers, see our <a href="how-much-does-concrete-resurfacing-cost-toronto.html">2026 resurfacing cost guide</a>.</p>
 
       <figure class="article-img-block">
-        <img src="../images/blog/repaired-concrete-porch-steps-sandstone-overlay-toronto.jpg" alt="Front porch and steps of a red brick Toronto house resurfaced with a warm sandstone-toned decorative overlay after concrete crack repair" width="1200" height="800" loading="lazy">
+        <picture><source type="image/webp" srcset="../images/blog/repaired-concrete-porch-steps-sandstone-overlay-toronto.webp"><img src="../images/blog/repaired-concrete-porch-steps-sandstone-overlay-toronto.jpg" alt="Front porch and steps of a red brick Toronto house resurfaced with a warm sandstone-toned decorative overlay after concrete crack repair" width="1200" height="800" loading="lazy"></picture>
         <figcaption>After routing, sealing and edge rebuilding, an overlay turns a visible repair into a finished surface.</figcaption>
       </figure>
 
@@ -559,6 +565,21 @@
           <a href="" onclick="Calendly.initPopupWidget({url:'https://calendly.com/artisancoat'});return false;" class="sidebar-cta sidebar-cta-gold" style="display:inline-block;">Book Free Assessment</a>
           <a href="https://wa.me/14168898273?text=Hi!%20I%20have%20a%20cracked%20concrete%20slab%20%E2%80%94%20can%20you%20take%20a%20look%3F" target="_blank" rel="noopener" class="sidebar-cta sidebar-cta-wa" style="display:inline-block; margin-top:0;">&#128172; WhatsApp a Photo</a>
         </div>
+      </div>
+
+      <h2>Common Questions</h2>
+
+      <div class="faq-block">
+        <h3>Can I just fill a concrete crack with caulking from the hardware store?</h3>
+        <p>You can, but it is a cosmetic fix, not a repair. A bead of filler pressed into a dirty, unprepared crack has almost nothing to grip, so it shrinks, splits and pulls away within a winter or two in the GTA. A lasting repair opens the crack into a clean groove, removes the dust and fills it with a material matched to the crack: flexible polyurethane sealant for a moving crack, structural epoxy for a stable one, polymer-modified mortar for spalled edges.</p>
+      </div>
+      <div class="faq-block">
+        <h3>How much does concrete crack repair cost in Toronto in 2026?</h3>
+        <p>Routing and sealing a slab crack typically runs $8–$15 per linear foot with a $400–$700 minimum for a service visit. Structural epoxy injection is $20–$40 per linear foot. Rebuilding spalled edges or step nosings with polymer-modified mortar is $250–$600 per area. Crack repair followed by a full decorative overlay runs $1,800–$3,500 for a set of steps and $2,500–$6,000 for a porch, still 40–60% below tearing out and replacing the slab.</p>
+      </div>
+      <div class="faq-block">
+        <h3>Should I repair a concrete crack before winter or wait until spring?</h3>
+        <p>Seal it before winter if you can. Water that gets into an open crack freezes and expands by about 9%, so every freeze-thaw cycle wedges the crack wider and loosens the concrete around it. Routing and sealing can be done in dry weather down to about 5°C. Full overlays and structural work need warmer conditions, so a crack that is caught in November is often sealed now and resurfaced in spring.</p>
       </div>
 
       <h2>Where We Work</h2>

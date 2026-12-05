@@ -1,6 +1,90 @@
 {
-  "_note": "Backlog of planned topics. The writer picks the top unused item. A topic is only removed once its HTML page exists. RULE: never add an entry to blog/posts.json unless blog/<slug>.html is committed in the same change; a manifest entry without a page renders as a 404 card on /blog/. Run blog-automation/check-blog.py before publishing.",
+  "_note": "Backlog of planned topics. The writer picks the top unused item. A topic is only removed once its HTML page exists. RULE: never add an entry to blog/posts.json unless blog/<slug>.html is committed in the same change; a manifest entry without a page renders as a 404 card on /blog/. Run blog-automation/check-blog.py before publishing. ROTATION: pick so that no category exceeds 35% of the last 12 posts and How-To, Products, Seasonal and poured-concrete topics each appear at least once per 6 runs. Case Study posts need J's own project photos and facts; do not invent them.",
   "topics": [
+    {
+      "slug": "concrete-resurfacing-prep-toronto",
+      "title": "How Concrete Resurfacing Prep Works in Toronto: Grinding, Crack Repair & Priming",
+      "category": "How-To",
+      "keywords": [
+        "concrete resurfacing prep Toronto",
+        "concrete grinding GTA",
+        "concrete overlay preparation",
+        "why resurfacing fails",
+        "concrete primer Toronto"
+      ]
+    },
+    {
+      "slug": "clean-decorative-concrete-toronto",
+      "title": "How to Clean and Maintain Decorative Concrete in Toronto Without Damaging It",
+      "category": "How-To",
+      "keywords": [
+        "clean decorative concrete Toronto",
+        "maintain stamped concrete GTA",
+        "pressure washing concrete Toronto",
+        "concrete cleaner safe for sealer",
+        "Jewelstone maintenance"
+      ]
+    },
+    {
+      "slug": "concrete-sealer-types-toronto",
+      "title": "Concrete Sealer Types for Toronto Winters: Penetrating vs Acrylic vs Polyurethane",
+      "category": "Products",
+      "keywords": [
+        "concrete sealer Toronto",
+        "penetrating concrete sealer GTA",
+        "acrylic concrete sealer",
+        "best concrete sealer for salt",
+        "polyurethane concrete sealer"
+      ]
+    },
+    {
+      "slug": "polyaspartic-vs-epoxy-toronto",
+      "title": "Polyaspartic vs Epoxy Floor Coatings in Toronto: Which One Survives a GTA Garage",
+      "category": "Products",
+      "keywords": [
+        "polyaspartic vs epoxy Toronto",
+        "garage floor coating GTA",
+        "polyaspartic floor Toronto",
+        "epoxy garage floor Toronto",
+        "flake floor coating"
+      ]
+    },
+    {
+      "slug": "microcement-products-explained-toronto",
+      "title": "Microcement Systems Explained: Base Coats, Fine Coats and Sealers Used in Toronto",
+      "category": "Products",
+      "keywords": [
+        "microcement system Toronto",
+        "microcement base coat",
+        "microcement sealer",
+        "microcement brands GTA",
+        "how microcement is applied"
+      ]
+    },
+    {
+      "slug": "spring-concrete-inspection-checklist-toronto",
+      "title": "Spring Concrete Inspection Checklist for Toronto Homeowners: What Winter Left Behind",
+      "category": "Seasonal",
+      "keywords": [
+        "spring concrete inspection Toronto",
+        "winter concrete damage GTA",
+        "concrete checklist spring",
+        "salt damage concrete Toronto",
+        "when to book resurfacing"
+      ]
+    },
+    {
+      "slug": "concrete-resurfacing-timeline-toronto",
+      "title": "How Long Does Concrete Resurfacing Take in Toronto? Day-by-Day Timeline",
+      "category": "How-To",
+      "keywords": [
+        "how long does concrete resurfacing take",
+        "concrete resurfacing timeline Toronto",
+        "resurfacing cure time GTA",
+        "when can I walk on resurfaced concrete",
+        "concrete overlay drying time"
+      ]
+    },
     {
       "slug": "concrete-balcony-resurfacing-toronto",
       "title": "Concrete Balcony Resurfacing in Toronto: 2026 Costs, Coatings & the Repair Window That Closes in October",
@@ -246,7 +330,7 @@
     {
       "slug": "sunken-concrete-repair-toronto",
       "title": "Sunken Concrete Slab Repair in Toronto: Why It Settled and What Actually Fixes It",
-      "category": "How-To Guide",
+      "category": "How-To",
       "keywords": [
         "sunken concrete repair Toronto",
         "concrete levelling Toronto",
@@ -331,7 +415,7 @@
     {
       "slug": "salt-damage-concrete-repair-toronto",
       "title": "Salt Damage on Concrete in Toronto: How to Repair It — and Stop It Coming Back",
-      "category": "Seasonal Tips",
+      "category": "Seasonal",
       "keywords": [
         "salt damage concrete repair Toronto",
         "concrete scaling repair GTA",
@@ -343,7 +427,7 @@
     {
       "slug": "microcement-maintenance-cleaning-toronto",
       "title": "Microcement Maintenance in Toronto: How to Clean, Protect and Reseal a Seamless Surface",
-      "category": "How-To Guide",
+      "category": "How-To",
       "keywords": [
         "microcement maintenance Toronto",
         "how to clean microcement GTA",
@@ -510,7 +594,7 @@
     {
       "slug": "concrete-resurfacing-cold-weather-toronto",
       "title": "Cold Weather Concrete Resurfacing in Toronto: The Window Closes Sooner Than You Think",
-      "category": "Seasonal Tips",
+      "category": "Seasonal",
       "keywords": [
         "cold weather concrete resurfacing Toronto",
         "concrete overlay temperature GTA",
@@ -547,7 +631,7 @@
     {
       "slug": "parging-repair-foundation-toronto",
       "title": "Parging Repair in Toronto: Why Your Foundation Coating Is Crumbling — and What It Costs to Fix",
-      "category": "How-To Guide",
+      "category": "How-To",
       "keywords": [
         "parging repair Toronto",
         "foundation parging GTA",
@@ -573,7 +657,7 @@
     {
       "slug": "spalling-concrete-repair-toronto",
       "title": "Spalling Concrete Repair in Toronto: Why Your Slab Is Flaking — and What Actually Fixes It",
-      "category": "How-To Guide",
+      "category": "How-To",
       "keywords": [
         "spalling concrete repair Toronto",
         "flaking concrete GTA",
@@ -584,7 +668,7 @@
     {
       "slug": "concrete-sealing-before-winter-toronto",
       "title": "Concrete Sealing in Toronto: What Freeze-Thaw Really Does to Your Slab — and How to Stop It Before Winter",
-      "category": "Seasonal Tips",
+      "category": "Seasonal",
       "keywords": [
         "concrete sealing Toronto",
         "driveway sealing GTA",

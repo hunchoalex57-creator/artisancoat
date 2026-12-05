@@ -361,6 +361,11 @@
     }
     .article-cta-btns { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
 
+    /* FAQ */
+    .faq-block { border: 1px solid var(--border); border-radius: 4px; padding: 18px 22px; margin-bottom: 14px; }
+    .faq-block h3 { margin: 0 0 10px !important; font-size: 1.15rem !important; }
+    .faq-block p { margin: 0 !important; }
+
     /* ── LIGHT THEME ─────────────────────────────────────────── */
     main { background: #faf9f7 !important; }
     .article-body { color: #2c2826; }
@@ -386,6 +391,7 @@
     .related-card { background: #fff !important; border-color: #e0dbd0 !important; }
     .related-card-title { color: #111 !important; }
     .article-img-block figcaption { background: #f0ebe2 !important; border-top-color: #e5e0d6 !important; color: #999 !important; }
+    .faq-block { border-color: #e5e0d6 !important; background: #fff !important; }
   </style></head>
 <body>
 
@@ -437,7 +443,7 @@
 </header>
 
 <figure class="article-featured-img-wrap">
-  <img class="article-featured-img" src="../images/blog/ice-melt-safe-for-concrete-toronto-hero.jpg" alt="Shovelled concrete front walkway and steps with a light scatter of sand at a red-brick Toronto home in December, showing a concrete-safe approach to ice" width="1536" height="1024" loading="eager">
+  <picture><source type="image/webp" sizes="100vw" srcset="../images/blog/ice-melt-safe-for-concrete-toronto-hero-800.webp 800w, ../images/blog/ice-melt-safe-for-concrete-toronto-hero.webp 1536w"><img class="article-featured-img" src="../images/blog/ice-melt-safe-for-concrete-toronto-hero.jpg" alt="Shovelled concrete front walkway and steps with a light scatter of sand at a red-brick Toronto home in December, showing a concrete-safe approach to ice" width="1536" height="1024" loading="eager"></picture>
 </figure>
 
 <main style="background: #faf9f7;">
@@ -465,7 +471,7 @@
       </div>
 
       <figure class="article-img-block">
-        <img src="../images/blog/salt-scaled-concrete-step-spalling-closeup-gta.jpg" alt="Close-up of a salt-scaled concrete step in the GTA with the cement paste flaked away and aggregate exposed, typical de-icer damage on Toronto concrete" width="1200" height="800" loading="lazy">
+        <picture><source type="image/webp" srcset="../images/blog/salt-scaled-concrete-step-spalling-closeup-gta.webp"><img src="../images/blog/salt-scaled-concrete-step-spalling-closeup-gta.jpg" alt="Close-up of a salt-scaled concrete step in the GTA with the cement paste flaked away and aggregate exposed, typical de-icer damage on Toronto concrete" width="1200" height="800" loading="lazy"></picture>
         <figcaption>Scaling: the top layer of paste lets go and exposes the aggregate underneath. Once this starts, every winter takes a little more.</figcaption>
       </figure>
 
@@ -506,7 +512,7 @@
       </ul>
 
       <figure class="article-img-block">
-        <img src="../images/blog/sand-grit-bucket-concrete-porch-winter-toronto.jpg" alt="Galvanized bucket of coarse sand with a scoop on a cleared concrete porch landing in winter, the concrete-safe traction option for Toronto steps" width="1200" height="800" loading="lazy">
+        <picture><source type="image/webp" srcset="../images/blog/sand-grit-bucket-concrete-porch-winter-toronto.webp"><img src="../images/blog/sand-grit-bucket-concrete-porch-winter-toronto.jpg" alt="Galvanized bucket of coarse sand with a scoop on a cleared concrete porch landing in winter, the concrete-safe traction option for Toronto steps" width="1200" height="800" loading="lazy"></picture>
         <figcaption>A bucket of coarse sand by the door costs a few dollars a season and does nothing to the slab.</figcaption>
       </figure>
 
@@ -519,7 +525,7 @@
       <p>Decorative overlays go further. A <a href="../jewelstone.html">Jewelstone resurfacing</a> system is a dense, polymer-modified layer far less absorbent than the old slab under it, finished with a frost-resistant sealer. It is why a resurfaced porch in Mississauga or Oakville can take ordinary winter salting without scaling where the original concrete could not.</p>
 
       <figure class="article-img-block">
-        <img src="../images/blog/sealed-concrete-driveway-meltwater-beading-mississauga.jpg" alt="Meltwater beading on a sealed broom-finish concrete driveway beside a snowbank in Mississauga, showing how a sealer keeps salt brine out of GTA concrete" width="1200" height="800" loading="lazy">
+        <picture><source type="image/webp" srcset="../images/blog/sealed-concrete-driveway-meltwater-beading-mississauga.webp"><img src="../images/blog/sealed-concrete-driveway-meltwater-beading-mississauga.jpg" alt="Meltwater beading on a sealed broom-finish concrete driveway beside a snowbank in Mississauga, showing how a sealer keeps salt brine out of GTA concrete" width="1200" height="800" loading="lazy"></picture>
         <figcaption>On a sealed slab, meltwater and brine sit on top instead of soaking in. That is the whole difference between a surface that scales and one that does not.</figcaption>
       </figure>
 
@@ -570,6 +576,21 @@
           <a href="" onclick="Calendly.initPopupWidget({url:'https://calendly.com/artisancoat'});return false;" class="sidebar-cta sidebar-cta-gold" style="display:inline-block;">Book Free Assessment</a>
           <a href="https://wa.me/14168898273?text=Hi!%20My%20concrete%20has%20salt%20damage%20%E2%80%94%20can%20I%20get%20a%20quote%3F" target="_blank" rel="noopener" class="sidebar-cta sidebar-cta-wa" style="display:inline-block; margin-top:0;">&#128172; WhatsApp a Photo</a>
         </div>
+      </div>
+
+      <h2>Common Questions</h2>
+
+      <div class="faq-block">
+        <h3>What is the safest ice melt for concrete in Toronto?</h3>
+        <p>No de-icer is harmless to concrete, but calcium chloride used sparingly on a sealed, mature slab is the least damaging option that still works in a Toronto cold snap. Sand or grit for traction is the only product that does nothing to the concrete at all. Avoid magnesium chloride blends, fertilizer-based de-icers and any de-icer on concrete less than a year old.</p>
+      </div>
+      <div class="faq-block">
+        <h3>Does rock salt damage concrete steps and driveways?</h3>
+        <p>Yes, mostly indirectly. Rock salt (sodium chloride) draws brine into the pores of the concrete and increases the number of freeze-thaw cycles the surface goes through, which pops the top layer off as scaling. It also corrodes any steel inside the slab. Older, unsealed or non-air-entrained GTA concrete scales fastest, and new concrete should see no salt at all in its first winter.</p>
+      </div>
+      <div class="faq-block">
+        <h3>How much does salt damage on concrete cost to repair in the GTA?</h3>
+        <p>In 2026, rebuilding a spalled step nosing runs about $250 to $600 per area. Resurfacing salt-scaled front steps with a decorative overlay is typically $1,800 to $3,500, a porch $2,500 to $6,000 and a driveway $3,500 to $7,000, all 40 to 60 percent less than tearing out and re-pouring. A penetrating sealer applied before winter costs a fraction of any of those.</p>
       </div>
 
       <h2>Where We Work</h2>

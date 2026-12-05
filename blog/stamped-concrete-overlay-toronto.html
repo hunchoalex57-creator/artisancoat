@@ -361,6 +361,11 @@
     }
     .article-cta-btns { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
 
+    /* FAQ */
+    .faq-block { border: 1px solid var(--border); border-radius: 4px; padding: 18px 22px; margin-bottom: 14px; }
+    .faq-block h3 { margin: 0 0 10px !important; font-size: 1.15rem !important; }
+    .faq-block p { margin: 0 !important; }
+
     /* ── LIGHT THEME ─────────────────────────────────────────── */
     main { background: #faf9f7 !important; }
     .article-body { color: #2c2826; }
@@ -386,6 +391,7 @@
     .related-card { background: #fff !important; border-color: #e0dbd0 !important; }
     .related-card-title { color: #111 !important; }
     .article-img-block figcaption { background: #f0ebe2 !important; border-top-color: #e5e0d6 !important; color: #999 !important; }
+    .faq-block { border-color: #e5e0d6 !important; background: #fff !important; }
   </style></head>
 <body>
 
@@ -437,7 +443,7 @@
 </header>
 
 <figure class="article-featured-img-wrap">
-  <img class="article-featured-img" src="../images/blog/stamped-concrete-overlay-toronto-hero.jpg" alt="Stamped concrete overlay patio in a random flagstone pattern with sandstone colour and brown release behind a brick home in Mississauga, Toronto area" width="1536" height="1024" loading="eager">
+  <picture><source type="image/webp" sizes="100vw" srcset="../images/blog/stamped-concrete-overlay-toronto-hero-800.webp 800w, ../images/blog/stamped-concrete-overlay-toronto-hero.webp 1536w"><img class="article-featured-img" src="../images/blog/stamped-concrete-overlay-toronto-hero.jpg" alt="Stamped concrete overlay patio in a random flagstone pattern with sandstone colour and brown release behind a brick home in Mississauga, Toronto area" width="1536" height="1024" loading="eager"></picture>
 </figure>
 
 <main style="background: #faf9f7;">
@@ -478,7 +484,7 @@
       <p>Everything else, including spalled surfaces and wide-but-stable cracks, is handled in the prep stage with <a href="../concrete-repair-toronto.html">structural crack and spall repair</a> before the overlay goes on.</p>
 
       <figure class="article-img-block">
-        <img src="../images/blog/stamped-overlay-texture-mats-installation-toronto.jpg" alt="Slate texture stamp mats being pressed into a fresh grey polymer overlay on a Toronto backyard patio with brown release powder" width="1200" height="800" loading="lazy">
+        <picture><source type="image/webp" srcset="../images/blog/stamped-overlay-texture-mats-installation-toronto.webp"><img src="../images/blog/stamped-overlay-texture-mats-installation-toronto.jpg" alt="Slate texture stamp mats being pressed into a fresh grey polymer overlay on a Toronto backyard patio with brown release powder" width="1200" height="800" loading="lazy"></picture>
         <figcaption>Texture mats go down while the overlay is still soft, with the release agent dusted on first so the mat lifts clean and the colour settles in the grooves.</figcaption>
       </figure>
 
@@ -516,7 +522,7 @@
       <p>On colour, the rule is simple: lighter base, darker release. The release in the grooves is what gives the stone its shadow and depth. Two-tone, hand-antiqued finishes cost a little more and look far less like a product and far more like stone. For a broader look at what GTA homeowners are choosing this year, see our <a href="trending-exterior-concrete-designs-gta-2026.html">2026 exterior concrete trends</a>.</p>
 
       <figure class="article-img-block">
-        <img src="../images/blog/stamped-concrete-overlay-driveway-cobblestone-vaughan.jpg" alt="Stamped concrete overlay driveway in a European fan cobblestone pattern with grey-taupe base and charcoal release at a Vaughan home in the GTA" width="1200" height="800" loading="lazy">
+        <picture><source type="image/webp" srcset="../images/blog/stamped-concrete-overlay-driveway-cobblestone-vaughan.webp"><img src="../images/blog/stamped-concrete-overlay-driveway-cobblestone-vaughan.jpg" alt="Stamped concrete overlay driveway in a European fan cobblestone pattern with grey-taupe base and charcoal release at a Vaughan home in the GTA" width="1200" height="800" loading="lazy"></picture>
         <figcaption>A fan cobblestone pattern with a soldier-course border on a driveway: busy enough to hide tire marks and salt haze, with the border taking the straight edges.</figcaption>
       </figure>
 
@@ -547,7 +553,7 @@
       <p>Both are overlays on the same prepared slab, and we install both. A <strong>stamped overlay</strong> uses mats to reproduce a stone or brick pattern with a realistic relief. <a href="../jewelstone.html">Jewelstone</a> is a hand-troweled decorative system with banded, flagstone-cut or seamless looks, a finer texture underfoot, and more freedom on colour blending. Stamped tends to win on patios and driveways where a deep stone pattern is the point. Jewelstone tends to win on <a href="../porch-resurfacing-toronto.html">porches</a>, steps and front entries where crisp borders, risers and a smoother walking surface matter. Plenty of homes end up with both: a stamped patio out back, Jewelstone on the porch and steps.</p>
 
       <figure class="article-img-block">
-        <img src="../images/blog/stamped-concrete-slate-texture-release-closeup-gta.jpg" alt="Close-up of a sealed stamped concrete overlay in an ashlar slate pattern with terracotta base colour and dark brown release along the joints and low spots, GTA" width="1200" height="800" loading="lazy">
+        <picture><source type="image/webp" srcset="../images/blog/stamped-concrete-slate-texture-release-closeup-gta.webp"><img src="../images/blog/stamped-concrete-slate-texture-release-closeup-gta.jpg" alt="Close-up of a sealed stamped concrete overlay in an ashlar slate pattern with terracotta base colour and dark brown release along the joints and low spots, GTA" width="1200" height="800" loading="lazy"></picture>
         <figcaption>Slate texture up close: a lighter base with a darker release settled into the joints and low spots is what gives a stamped overlay its depth.</figcaption>
       </figure>
 
@@ -574,6 +580,21 @@
           <a href="" onclick="Calendly.initPopupWidget({url:'https://calendly.com/artisancoat'});return false;" class="sidebar-cta sidebar-cta-gold" style="display:inline-block;">Book Free Assessment</a>
           <a href="https://wa.me/14168898273?text=Hi!%20I%27d%20like%20a%20quote%20for%20a%20stamped%20concrete%20overlay." target="_blank" rel="noopener" class="sidebar-cta sidebar-cta-wa" style="display:inline-block; margin-top:0;">&#128172; WhatsApp a Photo</a>
         </div>
+      </div>
+
+      <h2>Common Questions</h2>
+
+      <div class="faq-block">
+        <h3>How much does a stamped concrete overlay cost in Toronto in 2026?</h3>
+        <p>A stamped concrete overlay in the GTA typically runs $13–$18 per square foot installed, including surface prep, the polymer overlay, pattern, integral colour, release and sealer. A new stamped pour is $22–$32 per square foot plus removal of the old slab, and interlocking pavers are usually $18–$30 per square foot installed. A typical 300 sq ft backyard patio overlay lands between $3,900 and $5,400.</p>
+      </div>
+      <div class="faq-block">
+        <h3>Can you put a stamped overlay over existing concrete?</h3>
+        <p>Yes, if the slab is structurally sound: level, not settling or heaving, with no height difference across cracks and no crumbling through its depth. The old surface is cleaned, profiled and repaired, then a polymer-modified overlay about a quarter to three-eighths of an inch thick is applied, stamped, coloured and sealed. A slab that has moved should be re-poured instead, because the overlay will follow the movement.</p>
+      </div>
+      <div class="faq-block">
+        <h3>How long does a stamped concrete overlay last in Toronto's climate?</h3>
+        <p>A properly installed stamped overlay on a sound slab lasts 15 to 25 years in the GTA. The sealer is the maintenance item: plan on re-sealing every two to three years to keep colour from fading and to stop de-icing salt from working into the pattern. Avoid salt for the first winter and use sand for traction instead.</p>
       </div>
 
       <h2>Where We Work</h2>

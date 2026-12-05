@@ -357,6 +357,11 @@
     }
     .article-cta-btns { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
 
+    /* FAQ */
+    .faq-block { border: 1px solid var(--border); border-radius: 4px; padding: 18px 22px; margin-bottom: 14px; }
+    .faq-block h3 { margin: 0 0 10px !important; font-size: 1.15rem !important; }
+    .faq-block p { margin: 0 !important; }
+
     /* ── LIGHT THEME ─────────────────────────────────────────── */
     main { background: #faf9f7 !important; }
     .article-body { color: #2c2826; }
@@ -382,6 +387,7 @@
     .related-card { background: #fff !important; border-color: #e0dbd0 !important; }
     .related-card-title { color: #111 !important; }
     .article-img-block figcaption { background: #f0ebe2 !important; border-top-color: #e5e0d6 !important; color: #999 !important; }
+    .faq-block { border-color: #e5e0d6 !important; background: #fff !important; }
   </style></head>
 <body>
 
@@ -431,7 +437,7 @@
 </header>
 
 <figure class="article-featured-img-wrap">
-  <img class="article-featured-img" src="../images/blog/cold-weather-concrete-pouring-toronto-hero.jpg" alt="Freshly poured concrete front walkway and steps covered with insulated curing blankets at a brick Toronto house on a frosty November morning" width="1536" height="1024" loading="eager">
+  <picture><source type="image/webp" sizes="100vw" srcset="../images/blog/cold-weather-concrete-pouring-toronto-hero-800.webp 800w, ../images/blog/cold-weather-concrete-pouring-toronto-hero.webp 1536w"><img class="article-featured-img" src="../images/blog/cold-weather-concrete-pouring-toronto-hero.jpg" alt="Freshly poured concrete front walkway and steps covered with insulated curing blankets at a brick Toronto house on a frosty November morning" width="1536" height="1024" loading="eager"></picture>
 </figure>
 
 <main style="background: #faf9f7;">
@@ -461,7 +467,7 @@
       <p>You rarely see this on day one. What you see is a slab that looks fine in December and then starts <strong>scaling</strong> in March: the top few millimetres flake off in thin sheets, exposing sand and aggregate, usually worst where water pooled or salt was applied. We get called to look at these every spring across Mississauga and Brampton, and the story is always the same: poured late, blankets came off too soon or were never used, and the first real freeze hit a slab that was still green.</p>
 
       <figure class="article-img-block">
-        <img src="../images/blog/frozen-concrete-surface-scaling-texture-toronto.jpg" alt="Close-up of a concrete slab surface in Toronto scaling and flaking after freezing before it cured, with frost in the pits and exposed aggregate" width="1200" height="800" loading="lazy">
+        <picture><source type="image/webp" srcset="../images/blog/frozen-concrete-surface-scaling-texture-toronto.webp"><img src="../images/blog/frozen-concrete-surface-scaling-texture-toronto.jpg" alt="Close-up of a concrete slab surface in Toronto scaling and flaking after freezing before it cured, with frost in the pits and exposed aggregate" width="1200" height="800" loading="lazy"></picture>
         <figcaption>Scaling on a slab that froze before it cured. The top layer flakes away in sheets and exposes the aggregate underneath.</figcaption>
       </figure>
 
@@ -481,7 +487,7 @@
       </ul>
 
       <figure class="article-img-block">
-        <img src="../images/blog/concrete-pour-steam-cold-morning-mississauga.jpg" alt="Ready-mix truck chute pouring warm concrete into front landing forms with steam rising on a cold morning at a Mississauga bungalow" width="1200" height="800" loading="lazy">
+        <picture><source type="image/webp" srcset="../images/blog/concrete-pour-steam-cold-morning-mississauga.webp"><img src="../images/blog/concrete-pour-steam-cold-morning-mississauga.jpg" alt="Ready-mix truck chute pouring warm concrete into front landing forms with steam rising on a cold morning at a Mississauga bungalow" width="1200" height="800" loading="lazy"></picture>
         <figcaption>Steam coming off a hot-water batch on a cold morning. The warmth has to be kept in from this moment on.</figcaption>
       </figure>
 
@@ -525,7 +531,7 @@
       </ul>
 
       <figure class="article-img-block">
-        <img src="../images/blog/heated-enclosure-winter-concrete-pour-gta.jpg" alt="Temporary heated poly enclosure with a propane heater over a newly poured concrete landing at a GTA house at dusk with snow on the ground" width="1200" height="800" loading="lazy">
+        <picture><source type="image/webp" srcset="../images/blog/heated-enclosure-winter-concrete-pour-gta.webp"><img src="../images/blog/heated-enclosure-winter-concrete-pour-gta.jpg" alt="Temporary heated poly enclosure with a propane heater over a newly poured concrete landing at a GTA house at dusk with snow on the ground" width="1200" height="800" loading="lazy"></picture>
         <figcaption>A framed poly enclosure with a heater inside is what makes a December landing or steps pour possible. It is also why it costs more.</figcaption>
       </figure>
 
@@ -553,6 +559,21 @@
           <a href="" onclick="Calendly.initPopupWidget({url:'https://calendly.com/artisancoat'});return false;" class="sidebar-cta sidebar-cta-gold" style="display:inline-block;">Book Free Assessment</a>
           <a href="https://wa.me/14168898273?text=Hi!%20Is%20it%20too%20late%20to%20pour%20concrete%20this%20year%3F%20Sending%20photos." target="_blank" rel="noopener" class="sidebar-cta sidebar-cta-wa" style="display:inline-block; margin-top:0;">&#128172; WhatsApp a Photo</a>
         </div>
+      </div>
+
+      <h2>Common Questions</h2>
+
+      <div class="faq-block">
+        <h3>What is the minimum temperature to pour concrete in Toronto?</h3>
+        <p>Canadian practice (CSA A23.1) treats any pour as cold-weather work once the air is at or forecast to fall below 5°C within 24 hours. Concrete can still be placed, but it has to arrive at 10°C or warmer and be kept above about 10°C for at least the first three days, usually seven for exterior slabs. Below roughly -5°C with no enclosure, a residential pour is not worth the risk.</p>
+      </div>
+      <div class="faq-block">
+        <h3>What happens if fresh concrete freezes?</h3>
+        <p>If the water in the mix freezes before the concrete reaches about 3.5 MPa, the ice expands inside the paste and breaks the bond that was forming. The slab can lose up to half its design strength permanently, and the surface scales and flakes within the first winter or two. A proper cure is not optional in cold weather; it is the job.</p>
+      </div>
+      <div class="faq-block">
+        <h3>How much more does a cold-weather concrete pour cost in the GTA?</h3>
+        <p>Expect roughly 10–20% on top of normal pricing for hot-water batching, a non-chloride accelerator and insulated curing blankets, which works out to about $1.50–$3.50 per square foot on flatwork. A temporary heated enclosure for front steps or a landing typically adds $600–$1,800 to the job, so a late-season set of steps that would be $4,500–$9,000 in summer runs closer to $5,200–$10,500.</p>
       </div>
 
       <h2>Where We Work</h2>
