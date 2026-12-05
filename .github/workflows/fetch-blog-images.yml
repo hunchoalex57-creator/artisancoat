@@ -1,0 +1,30 @@
+name: fetch-blog-images
+on:
+  push:
+    paths:
+      - .github/workflows/fetch-blog-images.yml
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download exported images
+        run: |
+          set -e
+          mkdir -p images/blog
+          curl -fsSL -o images/blog/resurfaced-concrete-porch-steps-grey-overlay-toronto.jpg 'https://export-download.canva.com/JjeHA/DAHbvGJjeHA/-1/0/0042-222326620465369014.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261205%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261205T055221Z&X-Amz-Expires=48876&X-Amz-Signature=7da3768ac16bfaef0fce387a0f20a16638fbd35557781a077e6dab8a225e6caa&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sat%2C%2005%20Dec%202026%2019%3A26%3A57%20GMT'
+          curl -fsSL -o images/blog/resurfaced-pool-deck-knockdown-texture-oakville.jpg 'https://export-download.canva.com/JjeHA/DAHbvGJjeHA/-1/0/0043-222326620465369014.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261205%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261205T101126Z&X-Amz-Expires=34473&X-Amz-Signature=d4f47660dca6fe93d834b21f3fbc2b4ec2369c083c5f7e32e3e2b3559310023a&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sat%2C%2005%20Dec%202026%2019%3A45%3A59%20GMT'
+          curl -fsSL -o images/blog/decorative-concrete-walkway-porch-greige-border-vaughan.jpg 'https://export-download.canva.com/JjeHA/DAHbvGJjeHA/-1/0/0044-222326620465369014.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261205%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261205T002406Z&X-Amz-Expires=71873&X-Amz-Signature=e8c21642af5ecb7d5b2cdbf04d494a59c014a5b901baa226d4a3670113036c10&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sat%2C%2005%20Dec%202026%2020%3A21%3A59%20GMT'
+          for f in resurfaced-concrete-porch-steps-grey-overlay-toronto resurfaced-pool-deck-knockdown-texture-oakville decorative-concrete-walkway-porch-greige-border-vaughan; do
+            file "images/blog/$f.jpg" | grep -q 'JPEG image data' || { echo "NOT JPEG: $f"; exit 1; }
+          done
+          ls -la images/blog/resurfaced-concrete-porch-steps-grey-overlay-toronto.jpg images/blog/resurfaced-pool-deck-knockdown-texture-oakville.jpg images/blog/decorative-concrete-walkway-porch-greige-border-vaughan.jpg
+      - name: Commit images
+        run: |
+          git config user.name "hunchoalex57-creator"
+          git config user.email "hunchoalex57@gmail.com"
+          git add images/blog/resurfaced-concrete-porch-steps-grey-overlay-toronto.jpg images/blog/resurfaced-pool-deck-knockdown-texture-oakville.jpg images/blog/decorative-concrete-walkway-porch-greige-border-vaughan.jpg
+          git commit -m "Add replacement blog images for three older posts"
+          git push
