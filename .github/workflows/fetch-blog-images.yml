@@ -1,0 +1,24 @@
+name: fetch-blog-images
+on:
+  push:
+    paths:
+      - .github/workflows/fetch-blog-images.yml
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download exported image
+        run: |
+          set -e
+          curl -fsSL -o images/blog/microcement-base-coat-installer-kneeling-toronto.jpg 'https://export-download.canva.com/-dv0M/DAHdDJ-dv0M/-1/0/0006-2324381936995945404.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261207%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261207T095140Z&X-Amz-Expires=19941&X-Amz-Signature=ea54006b32447747f409c0f53370152c4defc8b58dbcf952779326fe02404b6c&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Mon%2C%2007%20Dec%202026%2015%3A24%3A01%20GMT'
+          file images/blog/microcement-base-coat-installer-kneeling-toronto.jpg | grep -q 'JPEG image data' || { echo "NOT JPEG"; exit 1; }
+      - name: Commit image
+        run: |
+          git config user.name "hunchoalex57-creator"
+          git config user.email "hunchoalex57@gmail.com"
+          git add images/blog/microcement-base-coat-installer-kneeling-toronto.jpg
+          git commit -m "Add replacement base-coat image for microcement system post"
+          git push
