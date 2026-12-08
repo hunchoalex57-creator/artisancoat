@@ -689,3 +689,26 @@ button { border: none; background: none; cursor: pointer; font-family: inherit; 
 .scroll-top:hover svg {
   stroke: var(--dark);
 }
+
+/* Service page guide blocks (cr-guide), shared by service pages - Dec 2026 */
+.cr-guide { padding-top: 24px; }
+.cr-wrap { max-width: 880px; }
+.cr-guide h2 { font-family: 'Cormorant Garamond', serif; font-size: 2rem; font-weight: 600; color: var(--dark, #141414); margin: 48px 0 16px; line-height: 1.2; }
+.cr-guide h2:first-child { margin-top: 0; }
+.cr-guide p, .cr-guide li { font-family: 'Inter', sans-serif; font-size: 1rem; line-height: 1.75; color: #444; }
+.cr-guide p { margin-bottom: 14px; }
+.cr-guide a { color: var(--gold, #C4972A); text-decoration: underline; text-underline-offset: 2px; }
+.cr-table { width: 100%; border-collapse: collapse; margin: 18px 0 22px; font-family: 'Inter', sans-serif; font-size: 0.95rem; }
+.cr-table th { background: #1a1a1a; color: #fff; text-align: left; padding: 12px 14px; font-weight: 600; font-size: 0.8rem; letter-spacing: 0.04em; text-transform: uppercase; }
+.cr-table td { padding: 12px 14px; border-bottom: 1px solid #eaeaea; color: #333; }
+.cr-table tbody tr:nth-child(even) { background: #fafafa; }
+.cr-steps { padding-left: 22px; margin: 8px 0 16px; }
+.cr-steps li { margin-bottom: 10px; }
+.cr-cities { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px 16px; margin: 12px 0 8px; }
+details.cr-faq { border-bottom: 1px solid #e5e5e5; padding: 18px 0; }
+details.cr-faq summary { font-family: 'Inter', sans-serif; font-size: 1.02rem; font-weight: 600; color: #1a1a1a; cursor: pointer; list-style: none; display: flex; justify-content: space-between; gap: 12px; }
+details.cr-faq summary::-webkit-details-marker { display: none; }
+details.cr-faq summary::after { content: '+'; color: var(--gold, #C4972A); font-size: 1.4rem; line-height: 1; }
+details.cr-faq[open] summary::after { content: '\2212'; }
+details.cr-faq p { margin-top: 12px; }
+@media (max-width: 600px) { .cr-guide h2 { font-size: 1.6rem; } .cr-table th, .cr-table td { padding: 10px 8px; font-size: 0.85rem; } }
