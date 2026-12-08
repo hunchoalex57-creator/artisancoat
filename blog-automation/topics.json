@@ -1,5 +1,5 @@
 {
-  "_note": "Backlog of planned topics. The writer picks the top unused item. A topic is only removed once its HTML page exists. RULE: never add an entry to blog/posts.json unless blog/<slug>.html is committed in the same change; a manifest entry without a page renders as a 404 card on /blog/. Run blog-automation/check-blog.py before publishing. ROTATION: pick so that no category exceeds 35% of the last 12 posts and How-To, Products, Seasonal and poured-concrete topics each appear at least once per 6 runs. Case Study posts need J's own project photos and facts; do not invent them.",
+  "_note": "Backlog of planned topics. The writer picks the top unused item. A topic is only removed once its HTML page exists. RULE: never add an entry to blog/posts.json unless blog/<slug>.html is committed in the same change; a manifest entry without a page renders as a 404 card on /blog/. Run blog-automation/check-blog.py before publishing. ROTATION: pick so that no category exceeds 35% of the last 12 posts and How-To, Products, Seasonal and poured-concrete topics each appear at least once per 6 runs. Case Study posts need J's own project photos and facts; do not invent them. SEO: do not add topics whose main keyword is already targeted by a service page (porch, patio, driveway, pool deck, concrete repair, concrete resurfacing cost) or an existing post; strengthen that page instead.",
   "topics": [
     {
       "slug": "concrete-resurfacing-prep-toronto",
@@ -140,33 +140,6 @@
       "image": "images/microcement-kitchen-countertops-toronto.jpg"
     },
     {
-      "slug": "concrete-patio-resurfacing-toronto",
-      "title": "Concrete Patio Resurfacing in Toronto: Costs, Finishes & What to Expect",
-      "category": "Exterior Design",
-      "keywords": [
-        "concrete patio resurfacing Toronto",
-        "patio resurfacing GTA",
-        "concrete patio repair Toronto",
-        "patio resurfacing cost Ontario",
-        "decorative concrete patio GTA",
-        "Jewelstone patio Toronto"
-      ],
-      "image": "images/fire-pit-patio-concrete-overlay-toronto.jpg"
-    },
-    {
-      "slug": "concrete-porch-resurfacing-toronto",
-      "title": "Concrete Porch Resurfacing in Toronto: Costs, Finishes & What to Expect",
-      "category": "Exterior Design",
-      "keywords": [
-        "concrete porch resurfacing Toronto",
-        "porch resurfacing GTA",
-        "concrete porch repair Toronto",
-        "porch steps repair Toronto",
-        "Jewelstone porch Toronto",
-        "porch resurfacing cost GTA"
-      ]
-    },
-    {
       "slug": "microcement-floor-toronto",
       "title": "Microcement Floors in Toronto: The Seamless Interior Upgrade GTA Homeowners Are Choosing",
       "category": "Interior Trends",
@@ -203,18 +176,6 @@
         "exterior stucco Toronto",
         "EIFS repair Toronto",
         "stucco crack repair GTA"
-      ]
-    },
-    {
-      "slug": "concrete-driveway-resurfacing-toronto",
-      "title": "Concrete Driveway Resurfacing in Toronto: Costs, Options & What to Expect",
-      "category": "Cost & Value",
-      "keywords": [
-        "concrete driveway resurfacing Toronto",
-        "driveway resurfacing GTA",
-        "concrete driveway repair Toronto",
-        "driveway resurfacing cost Ontario",
-        "Jewelstone driveway Toronto"
       ]
     },
     {
@@ -377,18 +338,6 @@
       "excerpt": "Travertine is the most-requested outdoor finish of 2026 — and the first thing GTA homeowners cut when the quote lands. A travertine look concrete overlay bonds straight over your existing patio or pool deck for roughly half the price. Here are the real 2026 numbers, the four finishes people are asking for, and how to tell if your slab qualifies."
     },
     {
-      "slug": "concrete-resurfacing-cost-toronto",
-      "title": "Concrete Resurfacing Cost in Toronto: What You'll Actually Pay in 2026",
-      "category": "Cost & Value",
-      "keywords": [
-        "concrete resurfacing cost Toronto",
-        "concrete overlay price GTA",
-        "driveway resurfacing cost Toronto",
-        "concrete repair cost Toronto"
-      ],
-      "excerpt": "Most contractors won't give you a number until they're standing on your driveway. Here is what concrete resurfacing cost in Toronto really looks like in 2026 — priced by surface and by finish, with the five things that push a quote up and the honest math against full replacement."
-    },
-    {
       "slug": "seamless-indoor-outdoor-flooring-toronto",
       "title": "Seamless Indoor-Outdoor Flooring in Toronto: How One Surface Flows From Kitchen to Patio",
       "category": "Interior Trends",
@@ -485,17 +434,6 @@
         "microcement walls Vaughan"
       ],
       "excerpt": "Texture is the defining interior trend of 2026, but limewash and microcement are not interchangeable. Here is the honest comparison on water resistance, durability, and cost from 14+ years of microcement installs across Toronto and the GTA."
-    },
-    {
-      "slug": "concrete-resurfacing-lifespan-toronto",
-      "title": "Concrete Resurfacing Lifespan in Toronto: How Long It Actually Lasts",
-      "category": "Cost & Value",
-      "keywords": [
-        "concrete resurfacing lifespan Toronto",
-        "how long does concrete resurfacing last GTA",
-        "concrete overlay durability Toronto"
-      ],
-      "excerpt": "A professionally installed concrete overlay lasts 10 to 20 years in the GTA. A badly installed one starts failing in its second winter. Here are the real concrete resurfacing lifespan numbers by system, the five things that kill an overlay early, and the maintenance that doubles it."
     },
     {
       "slug": "microcement-laundry-mudroom-toronto",

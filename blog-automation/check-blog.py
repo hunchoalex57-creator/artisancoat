@@ -28,6 +28,12 @@ from urllib.parse import unquote
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 problems = []
 
+# Posts merged into a main page for SEO (Dec 2026): their canonical points at that
+# page and they stay out of sitemap.xml on purpose. Do not "fix" these two things.
+CONSOLIDATED = {
+    'how-much-does-concrete-resurfacing-cost-toronto': '/concrete-resurfacing-cost-toronto.html',
+}
+
 def rel(p): return os.path.relpath(p, ROOT)
 
 # --- manifest vs files ------------------------------------------------------
@@ -55,8 +61,10 @@ for p in posts:
 sitemap = open(os.path.join(ROOT, 'sitemap.xml'), encoding='utf-8').read()
 in_sitemap = set(re.findall(r'blog/([a-z0-9-]+)\.html', sitemap))
 for s in live:
-    if s not in in_sitemap:
+    if s not in in_sitemap and s not in CONSOLIDATED:
         problems.append(f'live post missing from sitemap.xml: blog/{s}.html')
+    if s in in_sitemap and s in CONSOLIDATED:
+        problems.append(f'consolidated post should not be in sitemap.xml: blog/{s}.html')
 for s in in_sitemap:
     if s != 'index' and s not in live:
         problems.append(f'sitemap.xml lists a page that does not exist: blog/{s}.html')
@@ -108,7 +116,8 @@ for s in live:
     if not re.search(r'<h1[\s>]', h):
         problems.append(f'blog/{s}.html: no <h1>')
     c = re.search(r'rel="canonical" href="([^"]+)"', h)
-    if not c or not c.group(1).endswith(f'/blog/{s}.html'):
+    want = CONSOLIDATED.get(s, f'/blog/{s}.html')
+    if not c or not c.group(1).endswith(want):
         problems.append(f'blog/{s}.html: canonical missing or wrong')
     scripts = re.findall(r'<script type="application/ld\+json">(.*?)</script>', h, re.S)
     types = []

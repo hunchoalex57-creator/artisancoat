@@ -54,6 +54,29 @@
   ]
 }
 </script>
+  <style>
+    .cr-guide { padding-top: 24px; }
+    .cr-wrap { max-width: 880px; }
+    .cr-guide h2 { font-family: 'Cormorant Garamond', serif; font-size: 2rem; font-weight: 600; color: var(--dark, #141414); margin: 48px 0 16px; line-height: 1.2; }
+    .cr-guide h2:first-child { margin-top: 0; }
+    .cr-guide p, .cr-guide li { font-family: 'Inter', sans-serif; font-size: 1rem; line-height: 1.75; color: #444; }
+    .cr-guide p { margin-bottom: 14px; }
+    .cr-guide a { color: var(--gold, #C4972A); text-decoration: underline; text-underline-offset: 2px; }
+    .cr-table { width: 100%; border-collapse: collapse; margin: 18px 0 22px; font-family: 'Inter', sans-serif; font-size: 0.95rem; }
+    .cr-table th { background: #1a1a1a; color: #fff; text-align: left; padding: 12px 14px; font-weight: 600; font-size: 0.8rem; letter-spacing: 0.04em; text-transform: uppercase; }
+    .cr-table td { padding: 12px 14px; border-bottom: 1px solid #eaeaea; color: #333; }
+    .cr-table tbody tr:nth-child(even) { background: #fafafa; }
+    .cr-steps { padding-left: 22px; margin: 8px 0 16px; }
+    .cr-steps li { margin-bottom: 10px; }
+    .cr-cities { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px 16px; margin: 12px 0 8px; }
+    details.cr-faq { border-bottom: 1px solid #e5e5e5; padding: 18px 0; }
+    details.cr-faq summary { font-family: 'Inter', sans-serif; font-size: 1.02rem; font-weight: 600; color: #1a1a1a; cursor: pointer; list-style: none; display: flex; justify-content: space-between; gap: 12px; }
+    details.cr-faq summary::-webkit-details-marker { display: none; }
+    details.cr-faq summary::after { content: '+'; color: var(--gold, #C4972A); font-size: 1.4rem; line-height: 1; }
+    details.cr-faq[open] summary::after { content: '\2212'; }
+    details.cr-faq p { margin-top: 12px; }
+    @media (max-width: 600px) { .cr-guide h2 { font-size: 1.6rem; } .cr-table th, .cr-table td { padding: 10px 8px; font-size: 0.85rem; } }
+  </style>
 </head>
 <body>
 <nav class="nav">
@@ -101,6 +124,85 @@
     <div class="split-row" style="margin-bottom:72px;"><div><img src="images/jewelstone-resurfacing-service-toronto.jpg" alt="Decorative concrete resurfacing Toronto driveway patio porch" loading="lazy" style="width:100%; height:380px; object-fit:cover; border-radius:3px; box-shadow:0 8px 40px rgba(0,0,0,0.14);" onerror="this.style.background='linear-gradient(135deg,#252525,#333)'; this.style.display='block'"></div><div><span class="eyebrow">Exterior · Most Popular</span><h2 style="font-family:var(--font-heading); font-size:2.4rem; font-weight:600; color:var(--charcoal); margin-bottom:16px; line-height:1.2;">Decorative Concrete Resurfacing Toronto</h2><p style="font-size:0.95rem; color:var(--mid-gray); line-height:1.78; margin-bottom:24px;">Polymer-modified decorative overlays applied over existing driveways, patios, pool decks, porches, and walkways. We repair structural damage first, then stamp and color the overlay in any stone, slate, brick, or tile pattern. Frost-resistant and built for Toronto's freeze-thaw climate. Saves 40–60% vs. full replacement.</p><a href="" onclick="Calendly.initPopupWidget({url:'https://calendly.com/artisancoat'});return false;" class="btn btn-gold">Get a Free Resurfacing Quote</a></div></div>
     <div class="split-row" style="margin-bottom:72px;"><div style="order:2;"><img src="images/microcement-installation-service-toronto.jpg" alt="Microcement floor and wall installation Toronto" loading="lazy" style="width:100%; height:380px; object-fit:cover; border-radius:3px; box-shadow:0 8px 40px rgba(0,0,0,0.14);" onerror="this.style.background='linear-gradient(135deg,#252525,#333)'; this.style.display='block'"></div><div style="order:1;"><span class="eyebrow">Interior &amp; Exterior · Premium</span><h2 style="font-family:var(--font-heading); font-size:2.4rem; font-weight:600; color:var(--charcoal); margin-bottom:16px; line-height:1.2;">Microcement Toronto — Seamless Surfaces</h2><p style="font-size:0.95rem; color:var(--mid-gray); line-height:1.78; margin-bottom:24px;">For interiors and premium exteriors, microcement delivers a seamless, ultra-modern finish applied directly over existing floors, walls, or counters without demolition. No grout lines. Any color. Waterproof and extremely durable.</p><a href="microcement.html" class="btn btn-gold">See Full Microcement Details</a></div></div>
     <div class="split-row" style="margin-bottom:72px;"><div><img src="images/concrete-restoration-toronto-gta.jpg" alt="Concrete repair sealing and staining Toronto GTA" loading="lazy" style="width:100%; height:380px; object-fit:cover; border-radius:3px; box-shadow:0 8px 40px rgba(0,0,0,0.14);" onerror="this.style.background='linear-gradient(135deg,#252525,#333)'; this.style.display='block'"></div><div><span class="eyebrow">Repair &amp; Protect</span><h2 style="font-family:var(--font-heading); font-size:2.4rem; font-weight:600; color:var(--charcoal); margin-bottom:16px; line-height:1.2;">Concrete Repair, Sealing &amp; Staining</h2><p style="font-size:0.95rem; color:var(--mid-gray); line-height:1.78; margin-bottom:24px;">We also do targeted crack repair, spalling restoration, edge rebuilding, penetrating sealers, and concrete staining. We assess your surface honestly and recommend what it actually needs — and nothing more.</p><a href="" onclick="Calendly.initPopupWidget({url:'https://calendly.com/artisancoat'});return false;" class="btn btn-gold">Get a Free Assessment</a></div></div>
+  </div>
+</section>
+<!-- RESURFACING GUIDE (added Dec 2026 for SEO depth) -->
+<section class="section cr-guide">
+  <div class="container cr-wrap">
+
+    <h2>Concrete Resurfacing vs. Replacement in Toronto</h2>
+    <p>Most of the cracked, spalled, or faded concrete we see across Toronto is still structurally sound underneath. The top layer took the beating from salt, freeze-thaw, and years of traffic, and the slab itself is fine. When that's the case, tearing it out is money spent on demolition, disposal, and a new pour that will start cracking again in 5–10 years.</p>
+    <p>Resurfacing keeps the slab and replaces the surface. We repair every crack and spalled area with structural fillers first, then bond a polymer-modified decorative overlay on top. Most projects cost <strong>40–60% less than full replacement</strong>, take 2–4 days instead of 1–2 weeks, and leave your lawn and landscaping untouched.</p>
+    <p>Resurfacing is <em>not</em> the answer when the slab has heaved, sunk, or has drainage pushing water under it. We check for that at the estimate and tell you straight if replacement is the better call. More on that in <a href="blog/can-you-resurface-cracked-concrete-toronto.html">Can you resurface cracked concrete?</a></p>
+
+    <h2>What Concrete Resurfacing Costs in Toronto</h2>
+    <p>Concrete resurfacing in the GTA typically runs <strong>$8–$18 per square foot</strong>, depending on the surface, its condition, and the finish you choose. Typical 2026 project ranges:</p>
+    <table class="cr-table">
+      <thead><tr><th>Surface</th><th>Typical size</th><th>Price range</th></tr></thead>
+      <tbody>
+        <tr><td><a href="porch-resurfacing-toronto.html">Front porch</a></td><td>80–200 sq ft</td><td>$2,000 – $6,000</td></tr>
+        <tr><td>Front steps &amp; walkway</td><td>40–120 sq ft</td><td>$1,800 – $4,500</td></tr>
+        <tr><td><a href="patio-resurfacing-toronto.html">Backyard patio</a></td><td>200–500 sq ft</td><td>$3,500 – $14,000</td></tr>
+        <tr><td><a href="driveway-resurfacing-toronto.html">Driveway</a></td><td>400–800 sq ft</td><td>$4,500 – $12,000</td></tr>
+        <tr><td><a href="pool-deck-resurfacing-toronto.html">Pool deck</a></td><td>500–1,000 sq ft</td><td>$6,000 – $18,000</td></tr>
+      </tbody>
+    </table>
+    <p>For what pushes a quote up or down, see the full <a href="concrete-resurfacing-cost-toronto.html">concrete resurfacing cost guide</a>, or get a ballpark in seconds with the <a href="quote-calculator.html">quote calculator</a>.</p>
+
+    <h2>How Our Concrete Resurfacing Process Works</h2>
+    <ol class="cr-steps">
+      <li><strong>Free estimate &amp; surface diagnosis.</strong> We measure, find every crack and soft spot, and tell you whether the slab is a resurfacing candidate.</li>
+      <li><strong>Surface preparation.</strong> Diamond grinding and cleaning so the overlay bonds to the concrete, not to dirt and old sealer. This is the step most failed jobs skipped.</li>
+      <li><strong>Crack &amp; spall repair.</strong> Structural repairs go in before any decorative layer, so the damage doesn't telegraph back through.</li>
+      <li><strong>Decorative overlay.</strong> Stamped, textured, or seamless. Flagstone, slate, cobblestone, wood plank, or a clean modern finish, in the colour you picked from samples at your estimate.</li>
+      <li><strong>Sealing &amp; walkthrough.</strong> A frost-resistant sealer, anti-slip grit on steps and pool decks, then a final walkthrough with you.</li>
+    </ol>
+    <p>Most porches take 1–2 days; driveways and pool decks 3–4. You can walk on it after 24–48 hours and drive on it after 7 days. <a href="how-it-works.html">See the full process</a>.</p>
+
+    <h2>Built for Toronto's Freeze-Thaw Winters</h2>
+    <p>GTA concrete goes through 20+ freeze-thaw cycles a year, plus road salt. That's why we use frost-resistant overlay systems and sealers made for Canadian winters, not the generic products sold for warm-climate pool decks. A properly prepped and sealed overlay lasts <strong>15–25 years</strong> here, with a reseal every 2–3 years. Every resurfacing job carries our <strong>3-year warranty</strong> on materials and workmanship.</p>
+    <p>Exterior work needs temperatures above 10°C to cure, so our outdoor season runs April through October. December through February is the best time to book a spring spot. Read <a href="blog/protect-concrete-freeze-thaw-toronto.html">how to protect concrete from freeze-thaw</a>.</p>
+
+    <h2>What We Resurface</h2>
+    <p><a href="porch-resurfacing-toronto.html">Porches</a> and <a href="blog/concrete-steps-resurfacing-toronto.html">front steps</a>, <a href="patio-resurfacing-toronto.html">patios</a>, <a href="driveway-resurfacing-toronto.html">driveways</a>, <a href="pool-deck-resurfacing-toronto.html">pool decks</a>, walkways, and garage floors. Outdoors we install <a href="jewelstone.html">Jewelstone decorative overlays</a>; indoors, seamless <a href="microcement.html">microcement</a> for floors, walls, and bathrooms. Need repair only? See <a href="concrete-repair-toronto.html">concrete repair</a>.</p>
+
+    <h2>Concrete Resurfacing Across the GTA</h2>
+    <p>Based in Brampton, we resurface concrete across Toronto and the surrounding cities:</p>
+    <ul class="cr-cities">
+      <li><a href="north-york-concrete-resurfacing.html">North York</a></li>
+      <li><a href="etobicoke-concrete-resurfacing.html">Etobicoke</a></li>
+      <li><a href="scarborough-concrete-resurfacing.html">Scarborough</a></li>
+      <li><a href="mississauga-concrete-resurfacing.html">Mississauga</a></li>
+      <li><a href="brampton-concrete-resurfacing.html">Brampton</a></li>
+      <li><a href="caledon-concrete-resurfacing.html">Caledon</a></li>
+      <li><a href="vaughan-concrete-resurfacing.html">Vaughan</a></li>
+      <li><a href="richmond-hill-concrete-resurfacing.html">Richmond Hill</a></li>
+      <li><a href="markham-concrete-resurfacing.html">Markham</a></li>
+      <li><a href="oakville-concrete-resurfacing.html">Oakville</a></li>
+      <li><a href="burlington-concrete-resurfacing.html">Burlington</a></li>
+      <li><a href="milton-concrete-resurfacing.html">Milton</a></li>
+      <li><a href="georgetown-concrete-resurfacing.html">Georgetown</a></li>
+      <li><a href="hamilton-concrete-resurfacing.html">Hamilton</a></li>
+    </ul>
+
+    <h2>Concrete Resurfacing Toronto — Common Questions</h2>
+    <details class="cr-faq">
+      <summary>Can you resurface concrete in winter?</summary>
+      <p>Outdoor resurfacing needs temperatures above 10°C to cure properly, so exterior jobs run April through October. Interior microcement continues year-round. Booking in winter locks in your spot before the spring rush.</p>
+    </details>
+    <details class="cr-faq">
+      <summary>Will the overlay crack like my old concrete did?</summary>
+      <p>We repair the cracks underneath first, and the polymer-modified overlay flexes better than plain concrete. If the slab itself is moving (heaving or settling), we'll tell you at the estimate instead of covering it up.</p>
+    </details>
+    <details class="cr-faq">
+      <summary>Can you fix a resurfacing job another contractor did?</summary>
+      <p>Yes. Failed sealers, lifting or peeling overlays, and patchy repairs are a regular part of our work. We find out why it failed, remove what isn't bonded, and rebuild it properly.</p>
+    </details>
+    <details class="cr-faq">
+      <summary>How do I get a price without a site visit?</summary>
+      <p>WhatsApp 3–5 photos (a close-up of the damage and a wide shot) plus rough measurements to 416-889-8273. We reply with a price range, usually within a few hours during business hours. More answers on our <a href="faq.html">FAQ page</a>.</p>
+    </details>
+
   </div>
 </section>
 <div class="cta-banner">
