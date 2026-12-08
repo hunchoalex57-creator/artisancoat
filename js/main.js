@@ -23,10 +23,14 @@ if (toggle && mobileNav) {
 }
 
 // ── ACTIVE NAV LINK ──────────────────────────────────────────
-const currentPage = window.location.pathname.split('/').pop() || 'index.html';
+// Compare full paths so "/" and "/index.html" (and "/blog/" and "/blog/index.html") match.
+const normPath = p => (p.endsWith('/') ? p + 'index.html' : p);
+const currentPath = normPath(window.location.pathname);
 document.querySelectorAll('.nav-links a, .nav-mobile a').forEach(link => {
   const href = link.getAttribute('href');
-  if (href === currentPage || (currentPage === '' && href === 'index.html')) {
+  if (!href || href.startsWith('#') || /^(tel|mailto):/.test(href)) return;
+  const url = new URL(href, window.location.href);
+  if (url.origin === window.location.origin && !url.hash && normPath(url.pathname) === currentPath) {
     link.classList.add('active');
   }
 });
