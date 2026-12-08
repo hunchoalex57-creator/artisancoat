@@ -115,6 +115,9 @@ for s in live:
         problems.append(f'blog/{s}.html: meta description is {len(desc)} chars (want 140-160)')
     if not re.search(r'<h1[\s>]', h):
         problems.append(f'blog/{s}.html: no <h1>')
+    # Home is "/" and the blog is "/blog/": index.html URLs duplicate them (SEO audit, Dec 2026).
+    if re.search(r'href="(?:\.\./)?(?:blog/)?index\.html"', h):
+        problems.append(f'blog/{s}.html: links to index.html; use href="/" for Home and "/blog/" for the blog')
     c = re.search(r'rel="canonical" href="([^"]+)"', h)
     want = CONSOLIDATED.get(s, f'/blog/{s}.html')
     if not c or not c.group(1).endswith(want):

@@ -19,7 +19,7 @@ BY = {p['slug']: p for p in POSTS}
 
 CURATED = {
     'services.html': ('Guides Before You Book', [
-        'how-much-does-concrete-resurfacing-cost-toronto', 'concrete-resurfacing-vs-replacement-toronto',
+        'concrete-resurfacing-vs-replacement-toronto', 'how-long-does-concrete-resurfacing-last-toronto',
         'poured-concrete-toronto', 'best-time-to-resurface-concrete-toronto']),
     'jewelstone.html': ('Jewelstone, Explained', [
         'what-is-jewelstone-decorative-concrete-toronto', 'trending-exterior-concrete-designs-gta-2026',
@@ -81,7 +81,7 @@ def block(title, slugs):
     </div>
     <div class="blog-teaser-grid">
 {''.join(cards)}    </div>
-    <div class="blog-teaser-all"><a href="blog/index.html">All guides &rarr;</a></div>
+    <div class="blog-teaser-all"><a href="/blog/">All guides &rarr;</a></div>
   </div>
 </section>
 {END}
