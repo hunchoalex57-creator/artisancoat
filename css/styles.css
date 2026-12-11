@@ -153,12 +153,17 @@ button { border: none; background: none; cursor: pointer; font-family: inherit; 
   display: inline-block; font-size: 0.72rem; font-weight: 600;
   letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); margin-bottom: 20px;
 }
-.hero h1 {
+/* Keyword H1 styled as the small gold line above the hero title */
+.hero h1.hero-eyebrow {
+  font-family: inherit; font-size: 0.72rem; font-weight: 600; line-height: 1.5;
+  color: var(--gold); margin: 0 0 20px;
+}
+.hero h1, .hero .hero-title {
   font-family: var(--font-heading);
   font-size: clamp(2.8rem, 6vw, 4.8rem);
   font-weight: 600; line-height: 1.08; color: var(--white); margin-bottom: 24px;
 }
-.hero h1 em { font-style: italic; color: var(--gold); }
+.hero h1 em, .hero .hero-title em { font-style: italic; color: var(--gold); }
 .hero-sub {
   font-size: clamp(1rem, 2vw, 1.18rem);
   font-weight: 700;
@@ -167,7 +172,7 @@ button { border: none; background: none; cursor: pointer; font-family: inherit; 
 .hero-ctas { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
 .hero-sub-page { min-height: 58vh; }
 .hero-sub-page .hero-content { padding: 148px 24px 60px; }
-.hero-sub-page h1 { font-size: clamp(2.2rem, 5vw, 3.8rem); }
+.hero-sub-page h1, .hero-sub-page .hero-title { font-size: clamp(2.2rem, 5vw, 3.8rem); }
 
 /* ── TRUST BAR ─────────────────────────────────────────────── */
 .trust-bar { background: #1A1A1A; border-bottom: 1px solid rgba(196,151,42,0.2); }
@@ -627,7 +632,7 @@ button { border: none; background: none; cursor: pointer; font-family: inherit; 
 }
 @media (max-width: 480px) {
   .gallery-grid { grid-template-columns: 1fr; }
-  .hero h1 { font-size: 2.3rem; }
+  .hero h1, .hero .hero-title { font-size: 2.3rem; }
   .props-grid { grid-template-columns: repeat(2, 1fr); }
   .about-stats { grid-template-columns: 1fr; }
   /* stats-band: mobile — 2×2 grid, never stacked 1-column */
