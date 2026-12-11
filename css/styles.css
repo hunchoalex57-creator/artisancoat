@@ -807,3 +807,29 @@ details.cr-faq p { margin-top: 12px; }
   .ba-frame.ac-sweep .ba-handle { transition: left 1.1s cubic-bezier(.45,0,.2,1); }
   .mobile-cta a, .float-cta a { transition: transform .2s ease; }
 }
+
+/* Before/after pair, side by side */
+.bd-duo { position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: 14px; max-width: 1040px; margin: 0 auto; }
+.bd-side { position: relative; margin: 0; aspect-ratio: 4 / 3; overflow: hidden; border-radius: 8px; box-shadow: var(--shadow-lg); background: #222; }
+.bd-img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .6s cubic-bezier(.2,.7,.2,1), opacity .22s ease; }
+.bd-side:hover .bd-img { transform: scale(1.04); }
+.bd-duo.is-swap .bd-img { opacity: 0; }
+.bd-tag { position: absolute; top: 14px; left: 14px; font: 600 0.74rem var(--font-body); letter-spacing: 0.1em; text-transform: uppercase; padding: 7px 12px; border-radius: 3px; background: rgba(0,0,0,0.72); color: #fff; }
+.bd-tag-a { background: var(--gold); color: var(--dark); }
+.bd-arrow { position: absolute; top: 50%; left: 50%; z-index: 2; width: 48px; height: 48px; margin: -24px 0 0 -24px; border-radius: 50%; display: grid; place-items: center; background: var(--gold); color: var(--dark); box-shadow: 0 0 0 5px #fff, var(--shadow); }
+.bd-cap { text-align: center; max-width: 640px; margin: 16px auto 0; color: var(--charcoal); font-size: 0.98rem; }
+@media (max-width: 640px) {
+  .bd-duo { grid-template-columns: 1fr; gap: 10px; }
+  .bd-arrow { transform: rotate(90deg); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .bd-duo.is-in .bd-side { animation: bdIn .7s cubic-bezier(.2,.7,.2,1) both; }
+  .bd-duo.is-in .bd-side:last-of-type { animation-delay: .18s; }
+  .bd-duo.is-in .bd-arrow { animation: bdPop .5s .45s cubic-bezier(.3,1.6,.5,1) both; }
+}
+@keyframes bdIn { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+@keyframes bdPop { from { opacity: 0; transform: scale(.4); } to { opacity: 1; } }
+@media (max-width: 640px) and (prefers-reduced-motion: no-preference) {
+  .bd-duo.is-in .bd-arrow { animation-name: bdPopM; }
+  @keyframes bdPopM { from { opacity: 0; transform: rotate(90deg) scale(.4); } to { opacity: 1; transform: rotate(90deg); } }
+}

@@ -230,3 +230,13 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     r.addEventListener('keydown', stop, { once: true });
   }
 })();
+
+/* ── Before/after pair: slide in when it comes into view ──── */
+(function () {
+  var d = document.querySelector('.bd-duo');
+  if (!d || !('IntersectionObserver' in window)) return;
+  var io = new IntersectionObserver(function (es) {
+    es.forEach(function (e) { if (e.isIntersecting) { d.classList.add('is-in'); io.disconnect(); } });
+  }, { threshold: 0.2 });
+  io.observe(d);
+})();

@@ -27,7 +27,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css?v=1211b">
+  <link rel="stylesheet" href="css/styles.css?v=1211c">
   <script>function acBook(){if(window.Calendly&&Calendly.initPopupWidget){Calendly.initPopupWidget({url:'https://calendly.com/artisancoat'});return false}acBook.go=1;acLoadCal();return false}function acLoadCal(){if(acLoadCal.d)return;acLoadCal.d=1;var l=document.createElement('link');l.rel='stylesheet';l.href='https://assets.calendly.com/assets/external/widget.css';document.head.appendChild(l);var s=document.createElement('script');s.src='https://assets.calendly.com/assets/external/widget.js';s.async=true;s.onload=function(){if(acBook.go){acBook.go=0;Calendly.initPopupWidget({url:'https://calendly.com/artisancoat'})}};s.onerror=function(){if(acBook.go)location.href='https://calendly.com/artisancoat'};document.head.appendChild(s)}['pointerover','touchstart','focusin'].forEach(function(e){document.addEventListener(e,function(v){if(v.target.closest&&v.target.closest('[onclick*="acBook"]'))acLoadCal()},{passive:true})});</script>
   <link rel="preload" as="image" href="images/decorative-concrete-driveway-resurfacing-toronto.jpg" fetchpriority="high">
   <!-- Google Analytics -->
@@ -161,21 +161,19 @@
     <div class="section-header">
       <span class="eyebrow">Real Projects</span>
       <h2 class="section-title" id="ba-heading">See the Difference</h2>
-      <p class="section-sub">Drag the handle to compare the same surface before and after. Every photo is from one of our own GTA jobs.</p>
+      <p class="section-sub">The same surface, before and after. Every photo is from one of our own GTA jobs.</p>
     </div>
-    <div class="ba-tabs" role="group" aria-label="Choose a project"><button type="button" class="ba-tab is-on" data-i="0" aria-pressed="true">Walkway</button><button type="button" class="ba-tab" data-i="1" aria-pressed="false">Front steps</button><button type="button" class="ba-tab" data-i="2" aria-pressed="false">Porch landing</button><button type="button" class="ba-tab" data-i="3" aria-pressed="false">Entry steps</button></div>
-    <div class="ba-frame" style="--pos:50%">
-      <img class="ba-after" src="images/gal-markham-walkway-after.webp" width="1100" height="825" alt="Decorative stamped ashlar concrete walkway after resurfacing, Markham" decoding="async" loading="lazy">
-      <img class="ba-before" src="images/gal-markham-walkway-before.webp" width="1100" height="825" alt="Cracked uneven flagstone walkway before concrete resurfacing, Markham" decoding="async" loading="lazy">
-      <span class="ba-label ba-label-b">Before</span><span class="ba-label ba-label-a">After</span>
-      <span class="ba-handle" aria-hidden="true"><span></span></span>
-      <input class="ba-range" type="range" min="0" max="100" value="50" aria-label="Slide to compare before and after">
+    <div class="ba-tabs" role="group" aria-label="Choose a project"><button type="button" class="ba-tab is-on" data-i="0" aria-pressed="true">Etobicoke steps</button><button type="button" class="ba-tab" data-i="1" aria-pressed="false">Brampton porch</button><button type="button" class="ba-tab" data-i="2" aria-pressed="false">Toronto steps</button><button type="button" class="ba-tab" data-i="3" aria-pressed="false">Stair wall</button></div>
+    <div class="bd-duo">
+      <figure class="bd-side"><img class="bd-img bd-b" src="images/gal-etobicoke-steps-before.webp" width="1100" height="825" alt="Worn cracked front steps before concrete resurfacing, Etobicoke" decoding="async" loading="lazy"><figcaption class="bd-tag">Before</figcaption></figure>
+      <span class="bd-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      <figure class="bd-side"><img class="bd-img bd-a" src="images/gal-etobicoke-steps-after.webp" width="1100" height="825" alt="Decorative concrete front steps with stone-look treads after resurfacing, Etobicoke" decoding="async" loading="lazy"><figcaption class="bd-tag bd-tag-a">After</figcaption></figure>
     </div>
+    <p class="bd-cap" aria-live="polite">Etobicoke · Raw concrete steps and stoop wall, redone in a stone-look finish</p>
     <p class="ba-more"><a href="gallery.html">See 20+ more before-and-after projects in the gallery →</a></p>
   </div>
-  <script>(function(){var P=[["images/gal-markham-walkway-before.webp","images/gal-markham-walkway-after.webp","Cracked uneven flagstone walkway before concrete resurfacing, Markham","Decorative stamped ashlar concrete walkway after resurfacing, Markham"],["images/gal-retaining-wall-steps-before.webp","images/gal-retaining-wall-steps-after.webp","Worn front steps before resurfacing","Stone retaining wall and steps after concrete resurfacing, GTA"],["images/gal-jewelstone-landing-before.webp","images/gal-jewelstone-landing-after.webp","Worn porch landing before resurfacing","Jewelstone decorative concrete landing after resurfacing, GTA"],["images/gal-banded-porch-landing-before.webp","images/gal-banded-porch-landing-after.webp","Worn entry steps before resurfacing","Banded decorative concrete porch landing after resurfacing, GTA"]],s=document.currentScript.parentNode,f=s.querySelector('.ba-frame'),r=s.querySelector('.ba-range'),a=s.querySelector('.ba-after'),b=s.querySelector('.ba-before');
-  r.addEventListener('input',function(){f.style.setProperty('--pos',r.value+'%')});
-  s.querySelectorAll('.ba-tab').forEach(function(t){t.addEventListener('click',function(){var p=P[+t.dataset.i];b.src=p[0];a.src=p[1];b.alt=p[2];a.alt=p[3];r.value=50;f.style.setProperty('--pos','50%');
+  <script>(function(){var P=[["gal-etobicoke-steps", "Etobicoke · Raw concrete steps and stoop wall, redone in a stone-look finish", "Worn cracked front steps before concrete resurfacing, Etobicoke", "Decorative concrete front steps with stone-look treads after resurfacing, Etobicoke"], ["gal-brampton-porch", "Brampton · Plain stained porch floor, now grey stamped slate with a dark border", "Worn plain concrete covered porch floor before resurfacing, Brampton", "Grey stamped stone-look concrete porch floor after resurfacing, Brampton"], ["gal-toronto-steps", "Toronto · Crumbling front steps, rebuilt in a charcoal decorative finish", "Worn crumbling front porch steps before resurfacing, Toronto", "Charcoal decorative concrete front porch steps after resurfacing, Toronto"], ["gal-retaining-wall-steps", "GTA · Stained, patchy stair wall, now a brick-red block finish", "Worn patchy stair wall and steps before concrete resurfacing, GTA", "Stair wall and steps in a brick-red block finish after concrete resurfacing, GTA"]],s=document.currentScript.parentNode,d=s.querySelector('.bd-duo'),b=s.querySelector('.bd-b'),a=s.querySelector('.bd-a'),c=s.querySelector('.bd-cap');
+  s.querySelectorAll('.ba-tab').forEach(function(t){t.addEventListener('click',function(){var p=P[+t.dataset.i];d.classList.add('is-swap');setTimeout(function(){b.src='images/'+p[0]+'-before.webp';a.src='images/'+p[0]+'-after.webp';b.alt=p[2];a.alt=p[3];c.textContent=p[1];setTimeout(function(){d.classList.remove('is-swap')},60)},220);
   s.querySelectorAll('.ba-tab').forEach(function(x){x.classList.toggle('is-on',x===t);x.setAttribute('aria-pressed',x===t)})})})})();</script>
 </section>
 
@@ -784,7 +782,7 @@
   <img alt="Project photo">
 </div>
 
-<script src="js/main.js?v=1211b"></script>
+<script src="js/main.js?v=1211c"></script>
 
 <!-- Scroll to Top -->
 <button class="scroll-top" id="scrollTop" aria-label="Back to top">
