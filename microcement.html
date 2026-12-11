@@ -26,8 +26,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
-  <!-- Calendly popup widget -->
-  <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
+  <script>function acBook(){if(window.Calendly&&Calendly.initPopupWidget){Calendly.initPopupWidget({url:'https://calendly.com/artisancoat'});return false}acBook.go=1;acLoadCal();return false}function acLoadCal(){if(acLoadCal.d)return;acLoadCal.d=1;var l=document.createElement('link');l.rel='stylesheet';l.href='https://assets.calendly.com/assets/external/widget.css';document.head.appendChild(l);var s=document.createElement('script');s.src='https://assets.calendly.com/assets/external/widget.js';s.async=true;s.onload=function(){if(acBook.go){acBook.go=0;Calendly.initPopupWidget({url:'https://calendly.com/artisancoat'})}};s.onerror=function(){if(acBook.go)location.href='https://calendly.com/artisancoat'};document.head.appendChild(s)}['pointerover','touchstart','focusin'].forEach(function(e){document.addEventListener(e,function(v){if(v.target.closest&&v.target.closest('[onclick*="acBook"]'))acLoadCal()},{passive:true})});</script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -179,7 +178,7 @@
 <nav class="nav">
   <div class="nav-inner">
     <a href="/" class="nav-logo">
-      <img src="images/logo.png" alt="Artisan Coat" onerror="this.style.display='none'; this.nextElementSibling.style.display='block'">
+      <picture><source type="image/webp" srcset="images/logo.webp"><img decoding="async" width="400" height="199" src="images/logo.png" alt="Artisan Coat" onerror="this.style.display='none'; this.parentNode.nextElementSibling.style.display='block'"></picture>
       <span class="nav-logo-text" style="display:none">Artisan <span>Coat</span></span>
     </a>
     <ul class="nav-links">
@@ -190,7 +189,7 @@
       <li><a href="/blog/">Blog</a></li>
       <li><a href="contact.html">Contact</a></li>
     </ul>
-    <a href="" onclick="Calendly.initPopupWidget({url:'https://calendly.com/artisancoat'});return false;" class="btn btn-gold nav-cta">Free Estimate</a>
+    <a href="https://calendly.com/artisancoat" onclick="return acBook()" class="btn btn-gold nav-cta">Free Estimate</a>
     <button class="nav-toggle" aria-label="Open menu"><span></span><span></span><span></span></button>
   </div>
   <div class="nav-mobile">
@@ -208,7 +207,7 @@
     <p class="hero-title">Microcement —<br><em>No Grout. No Seams.<br>No Limits.</em></p>
     <p class="hero-sub">A seamless, ultra-modern coating for floors, walls, bathrooms, kitchens, and feature surfaces. Applied directly over your existing tile or concrete — no demolition, no mess, no weeks of renovation.</p>
     <div class="hero-ctas">
-      <a href="" onclick="Calendly.initPopupWidget({url:'https://calendly.com/artisancoat'});return false;" class="btn btn-gold">Get a Free Estimate</a>
+      <a href="https://calendly.com/artisancoat" onclick="return acBook()" class="btn btn-gold">Get a Free Estimate</a>
       <a href="tel:4168898273" class="btn btn-outline-white">📞 416-889-8273</a>
     </div>
   </div>
@@ -230,7 +229,7 @@
         <p>And the best part: it goes directly over your existing tile, concrete, or plywood subfloor. No demolition. No dumpster. Just a brand new surface in days, not weeks.</p>
       </div>
       <div class="about-img">
-        <img src="images/mc-what.jpg" alt="Seamless microcement floor in luxury commercial space Toronto" loading="lazy" onerror="this.style.background='linear-gradient(135deg,#252525,#333)'; this.style.minHeight='420px'">
+        <picture><source type="image/webp" srcset="images/mc-what.webp"><img decoding="async" width="1000" height="1231" src="images/mc-what.jpg" alt="Seamless microcement floor in luxury commercial space Toronto" loading="lazy" onerror="this.style.background='linear-gradient(135deg,#252525,#333)'; this.style.minHeight='420px'"></picture>
       </div>
     </div>
   </div>
@@ -284,42 +283,42 @@
     </div>
     <div class="services-grid">
       <div class="service-card">
-        <img class="service-card-img" src="images/microcement-residential-floor-toronto.jpg" alt="Microcement floor installation seamless residential Toronto" loading="lazy" onerror="this.style.background='linear-gradient(135deg,#252525,#383838)'">
+        <picture><source type="image/webp" srcset="images/microcement-residential-floor-toronto.webp"><img decoding="async" width="1000" height="1000" class="service-card-img" src="images/microcement-residential-floor-toronto.jpg" alt="Microcement floor installation seamless residential Toronto" loading="lazy" onerror="this.style.background='linear-gradient(135deg,#252525,#383838)'"></picture>
         <div class="service-card-body">
           <h3>Floors</h3>
           <p>Living rooms, kitchens, corridors, <a href="blog/microcement-basement-floor-toronto.html" style="color:var(--gold);">basements</a>, and commercial spaces. Applied over tile, concrete, or plywood — continuous wall-to-wall finish with no grout lines.</p>
         </div>
       </div>
       <div class="service-card">
-        <img class="service-card-img" src="images/mc-walls.jpg" alt="Microcement wall application bathroom Toronto" loading="lazy" onerror="this.style.background='linear-gradient(135deg,#252525,#383838)'">
+        <picture><source type="image/webp" srcset="images/mc-walls.webp"><img decoding="async" width="1000" height="750" class="service-card-img" src="images/mc-walls.jpg" alt="Microcement wall application bathroom Toronto" loading="lazy" onerror="this.style.background='linear-gradient(135deg,#252525,#383838)'"></picture>
         <div class="service-card-body">
           <h3>Walls & Bathrooms</h3>
           <p>Bathroom walls, shower surrounds, feature walls, and accent surfaces. Waterproof when properly sealed — a seamless, spa-like finish without tiles.</p>
         </div>
       </div>
       <div class="service-card">
-        <img class="service-card-img" src="images/mc-feature.jpg" alt="Microcement fireplace feature wall Toronto" loading="lazy" onerror="this.style.background='linear-gradient(135deg,#252525,#383838)'">
+        <picture><source type="image/webp" srcset="images/mc-feature.webp"><img decoding="async" width="1000" height="1000" class="service-card-img" src="images/mc-feature.jpg" alt="Microcement fireplace feature wall Toronto" loading="lazy" onerror="this.style.background='linear-gradient(135deg,#252525,#383838)'"></picture>
         <div class="service-card-body">
           <h3>Feature Walls & Fireplaces</h3>
           <p>TV walls, fireplace surrounds, and architectural feature surfaces. Microcement gives these elements a dramatic, high-end concrete aesthetic that's impossible to ignore.</p>
         </div>
       </div>
       <div class="service-card">
-        <img class="service-card-img" src="images/microcement-kitchen-backsplash-gta.jpg" alt="Microcement kitchen backsplash seamless finish Toronto" loading="lazy" onerror="this.style.background='linear-gradient(135deg,#252525,#383838)'">
+        <picture><source type="image/webp" srcset="images/microcement-kitchen-backsplash-gta.webp"><img decoding="async" width="1000" height="735" class="service-card-img" src="images/microcement-kitchen-backsplash-gta.jpg" alt="Microcement kitchen backsplash seamless finish Toronto" loading="lazy" onerror="this.style.background='linear-gradient(135deg,#252525,#383838)'"></picture>
         <div class="service-card-body">
           <h3>Kitchen Backsplash</h3>
           <p>A continuous, grout-free backsplash behind your counter. Easy to clean, stain resistant, and far more modern than standard tile.</p>
         </div>
       </div>
       <div class="service-card">
-        <img class="service-card-img" src="images/microcement-staircase-toronto.jpg" alt="Microcement staircase interior design Toronto" loading="lazy" onerror="this.style.background='linear-gradient(135deg,#252525,#383838)'">
+        <picture><source type="image/webp" srcset="images/microcement-staircase-toronto.webp"><img decoding="async" width="1000" height="1000" class="service-card-img" src="images/microcement-staircase-toronto.jpg" alt="Microcement staircase interior design Toronto" loading="lazy" onerror="this.style.background='linear-gradient(135deg,#252525,#383838)'"></picture>
         <div class="service-card-body">
           <h3>Interior Stairs</h3>
           <p>Seamless microcement on stair treads and risers creates a stunning architectural detail — especially paired with glass railings or open-concept spaces.</p>
         </div>
       </div>
       <div class="service-card">
-        <img class="service-card-img" src="images/microcement-commercial-floor-toronto.jpg" alt="Microcement commercial space floor GTA" loading="lazy" onerror="this.style.background='linear-gradient(135deg,#252525,#383838)'">
+        <picture><source type="image/webp" srcset="images/microcement-commercial-floor-toronto.webp"><img decoding="async" width="1000" height="966" class="service-card-img" src="images/microcement-commercial-floor-toronto.jpg" alt="Microcement commercial space floor GTA" loading="lazy" onerror="this.style.background='linear-gradient(135deg,#252525,#383838)'"></picture>
         <div class="service-card-body">
           <h3>Commercial Spaces</h3>
           <p>Boutiques, studios, restaurants, and offices. We've completed large-scale commercial microcement installations across the GTA — fast, clean, and built for heavy use.</p>
@@ -339,12 +338,12 @@
     </div>
     <div class="ba-grid">
       <div class="ba-pair">
-        <img src="images/tile-floor-before-microcement-toronto.jpg" alt="Before: dated red quarry tile floor in a kitchen and stair landing" loading="lazy" onerror="this.style.background='#2a2a2a'; this.style.minHeight='280px'">
+        <picture><source type="image/webp" srcset="images/tile-floor-before-microcement-toronto.webp"><img decoding="async" width="1000" height="1245" src="images/tile-floor-before-microcement-toronto.jpg" alt="Before: dated red quarry tile floor in a kitchen and stair landing" loading="lazy" onerror="this.style.background='#2a2a2a'; this.style.minHeight='280px'"></picture>
         <span class="ba-label">Before</span>
         <span class="ba-caption">Old red quarry tile — dated and tired</span>
       </div>
       <div class="ba-pair">
-        <img src="images/cream-microcement-floor-after-toronto.jpg" alt="After: the same kitchen floor in seamless cream microcement applied over the old tile" loading="lazy" onerror="this.style.background='#1a1a1a'; this.style.minHeight='280px'">
+        <picture><source type="image/webp" srcset="images/cream-microcement-floor-after-toronto.webp"><img decoding="async" width="1000" height="1238" src="images/cream-microcement-floor-after-toronto.jpg" alt="After: the same kitchen floor in seamless cream microcement applied over the old tile" loading="lazy" onerror="this.style.background='#1a1a1a'; this.style.minHeight='280px'"></picture>
         <span class="ba-label after">After</span>
         <span class="ba-caption">Seamless cream microcement — no demo, no dust, no mess</span>
       </div>
@@ -410,7 +409,7 @@
         </div>
       </div>
       <div>
-        <img src="images/mc-process.jpg" alt="Craftsman applying microcement by hand — professional application process" loading="lazy" style="width:100%; border-radius:3px; box-shadow:var(--shadow-lg);" onerror="this.style.background='linear-gradient(135deg,#252525,#333)'; this.style.minHeight='400px'">
+        <picture><source type="image/webp" srcset="images/mc-process.webp"><img decoding="async" width="1000" height="1285" src="images/mc-process.jpg" alt="Craftsman applying microcement by hand — professional application process" loading="lazy" style="width:100%; border-radius:3px; box-shadow:var(--shadow-lg);" onerror="this.style.background='linear-gradient(135deg,#252525,#333)'; this.style.minHeight='400px'"></picture>
       </div>
     </div>
   </div>
@@ -425,27 +424,27 @@
     </div>
     <div class="gallery-grid">
       <div class="gallery-item" data-cat="microcement">
-        <img src="images/mc-g1.jpg" alt="Seamless white microcement floor luxury boutique Toronto" loading="lazy" onerror="this.style.background='#2a2a2a'; this.style.minHeight='280px'">
+        <picture><source type="image/webp" srcset="images/mc-g1.webp"><img decoding="async" width="1000" height="1285" src="images/mc-g1.jpg" alt="Seamless white microcement floor luxury boutique Toronto" loading="lazy" onerror="this.style.background='#2a2a2a'; this.style.minHeight='280px'"></picture>
         <div class="gallery-overlay"><span class="gallery-label">Commercial Floor · Toronto</span></div>
       </div>
       <div class="gallery-item" data-cat="microcement">
-        <img src="images/mc-g2.jpg" alt="Dark charcoal microcement fireplace wall residential" loading="lazy" onerror="this.style.background='#2a2a2a'; this.style.minHeight='280px'">
+        <picture><source type="image/webp" srcset="images/mc-g2.webp"><img decoding="async" width="1000" height="1000" src="images/mc-g2.jpg" alt="Dark charcoal microcement fireplace wall residential" loading="lazy" onerror="this.style.background='#2a2a2a'; this.style.minHeight='280px'"></picture>
         <div class="gallery-overlay"><span class="gallery-label">Fireplace Feature Wall</span></div>
       </div>
       <div class="gallery-item" data-cat="microcement">
-        <img src="images/mc-g3.jpg" alt="Microcement stairs with glass railing architectural" loading="lazy" onerror="this.style.background='#2a2a2a'; this.style.minHeight='280px'">
+        <picture><source type="image/webp" srcset="images/mc-g3.webp"><img decoding="async" width="1000" height="1000" src="images/mc-g3.jpg" alt="Microcement stairs with glass railing architectural" loading="lazy" onerror="this.style.background='#2a2a2a'; this.style.minHeight='280px'"></picture>
         <div class="gallery-overlay"><span class="gallery-label">Interior Staircase</span></div>
       </div>
       <div class="gallery-item" data-cat="microcement">
-        <img src="images/mc-g4.jpg" alt="Cream microcement open plan kitchen floor luxury home" loading="lazy" onerror="this.style.background='#2a2a2a'; this.style.minHeight='280px'">
+        <picture><source type="image/webp" srcset="images/mc-g4.webp"><img decoding="async" width="1000" height="1238" src="images/mc-g4.jpg" alt="Cream microcement open plan kitchen floor luxury home" loading="lazy" onerror="this.style.background='#2a2a2a'; this.style.minHeight='280px'"></picture>
         <div class="gallery-overlay"><span class="gallery-label">Luxury Residential Floor</span></div>
       </div>
       <div class="gallery-item" data-cat="microcement">
-        <img src="images/mc-g5.jpg" alt="Microcement bathroom walls arched doorways Toronto" loading="lazy" onerror="this.style.background='#2a2a2a'; this.style.minHeight='280px'">
+        <picture><source type="image/webp" srcset="images/mc-g5.webp"><img decoding="async" width="1000" height="1499" src="images/mc-g5.jpg" alt="Microcement bathroom walls arched doorways Toronto" loading="lazy" onerror="this.style.background='#2a2a2a'; this.style.minHeight='280px'"></picture>
         <div class="gallery-overlay"><span class="gallery-label">Bathroom Walls</span></div>
       </div>
       <div class="gallery-item" data-cat="microcement">
-        <img src="images/mc-g6.jpg" alt="Gray microcement kitchen backsplash seamless" loading="lazy" onerror="this.style.background='#2a2a2a'; this.style.minHeight='280px'">
+        <picture><source type="image/webp" srcset="images/mc-g6.webp"><img decoding="async" width="1000" height="735" src="images/mc-g6.jpg" alt="Gray microcement kitchen backsplash seamless" loading="lazy" onerror="this.style.background='#2a2a2a'; this.style.minHeight='280px'"></picture>
         <div class="gallery-overlay"><span class="gallery-label">Kitchen Backsplash</span></div>
       </div>
     </div>
@@ -493,7 +492,7 @@
     <h2>Ready for a Seamless Surface?</h2>
     <p>Book a free consultation and we'll assess your space, discuss your color preferences, and give you a clear estimate — usually within 48 hours.</p>
     <div class="cta-buttons">
-      <a href="" onclick="Calendly.initPopupWidget({url:'https://calendly.com/artisancoat'});return false;" class="btn btn-gold">Book Free Estimate</a>
+      <a href="https://calendly.com/artisancoat" onclick="return acBook()" class="btn btn-gold">Book Free Estimate</a>
       <a href="tel:4168898273" class="btn btn-outline-white">Call 416-889-8273</a>
       <a href="https://wa.me/14168898273" class="btn btn-outline-white" target="_blank" rel="noopener">💬 WhatsApp</a>
     </div>
@@ -545,6 +544,42 @@
   </div>
 </section>
 <!-- BLOG TEASER END -->
+<!-- MICROCEMENT HUB START -->
+<section class="section" aria-labelledby="mc-hub-heading">
+  <style>
+    .mc-hub-list { columns:2; column-gap:40px; list-style:none; padding:0; margin:0 auto; max-width:1000px; }
+    @media (max-width:700px) { .mc-hub-list { columns:1; } }
+    .mc-hub-list li { break-inside:avoid; padding:9px 0; border-bottom:1px solid #e5e0d6; }
+    .mc-hub-list a { font-family:'Inter',sans-serif; font-size:.92rem; color:#222; text-decoration:none; }
+    .mc-hub-list a:hover { color:var(--gold); }
+  </style>
+  <div class="container">
+    <div class="section-header">
+      <span class="eyebrow">Microcement Guides</span>
+      <h2 class="section-title" id="mc-hub-heading">Every Microcement Guide, by Room and Topic</h2>
+    </div>
+    <ul class="mc-hub-list">
+        <li><a href="blog/microcement-home-bar-toronto.html">Microcement Home Bar in Toronto: 2026 Costs &amp; Design Ideas</a></li>
+        <li><a href="blog/microcement-products-explained-toronto.html">Microcement System Explained: Coats &amp; Sealers in Toronto</a></li>
+        <li><a href="blog/microcement-built-in-bench-shelves-toronto.html">Microcement Built-In Benches &amp; Shelves in Toronto (2026)</a></li>
+        <li><a href="blog/microcement-kitchen-island-toronto.html">Microcement Kitchen Island in Toronto: 2026 Costs &amp; Design</a></li>
+        <li><a href="blog/microcement-over-brick-walls-toronto.html">Microcement Over Brick Walls in Toronto: 2026 Costs &amp; Prep</a></li>
+        <li><a href="blog/microcement-range-hood-toronto.html">Microcement Range Hood in Toronto: 2026 Costs &amp; Heat Rules</a></li>
+        <li><a href="blog/commercial-microcement-restaurant-toronto.html">Commercial Microcement for Toronto Restaurants: 2026 Costs</a></li>
+        <li><a href="blog/dark-microcement-bathroom-toronto.html">Dark Microcement Bathroom in Toronto: 2026 Moody Spa Look</a></li>
+        <li><a href="blog/microcement-entryway-floor-toronto.html">Microcement Entryway Floors in Toronto: The Salt-Proof Foyer GTA Homeowners Are Choosing Before Winter</a></li>
+        <li><a href="blog/microcement-powder-room-toronto.html">Microcement Powder Room in Toronto: The Small-Room Statement GTA Homeowners Are Wrapping Floor to Ceiling</a></li>
+        <li><a href="blog/microcement-bathtub-surround-toronto.html">Microcement Bathtub Surround in Toronto: The Grout-Free Spa Look GTA Bathrooms Are Switching To</a></li>
+        <li><a href="blog/microcement-kitchen-backsplash-toronto.html">Microcement Kitchen Backsplash in Toronto: The Grout-Free 2026 Upgrade GTA Kitchens Are Switching To</a></li>
+        <li><a href="blog/microcement-over-tile-toronto.html">Microcement Over Tile in Toronto: The No-Demolition Bathroom Upgrade</a></li>
+        <li><a href="blog/venetian-plaster-vs-microcement-toronto.html">Venetian Plaster vs Microcement Walls in Toronto: Which Textured Finish Actually Belongs in Your Home</a></li>
+        <li><a href="blog/microcement-basement-floor-toronto.html">Microcement Basement Floors in Toronto: The Seamless Upgrade That Doesn't Cost You Ceiling Height</a></li>
+        <li><a href="blog/microcement-fireplace-surround-toronto.html">Microcement Fireplace Surrounds in Toronto: The 2026 Quiet Luxury Trend GTA Designers Are Building Around</a></li>
+        <li><a href="blog/microcement-accent-walls-toronto-2026.html">Microcement Accent Walls: The 2026 Interior Trend Taking Toronto Homes by Storm</a></li>
+    </ul>
+  </div>
+</section>
+<!-- MICROCEMENT HUB END -->
 <!-- WHATSAPP SPEED QUOTE -->
 <section style="background:#0e0e0e; padding:56px 24px; text-align:center; border-top:1px solid #222; border-bottom:1px solid #222;">
   <div style="max-width:700px; margin:0 auto;">
@@ -566,7 +601,7 @@
   <div class="container">
     <div class="footer-grid">
       <div>
-        <img src="images/logo.png" alt="Artisan Coat" onerror="this.style.display='none'; this.nextElementSibling.style.display='block'">
+        <picture><source type="image/webp" srcset="images/logo.webp"><img decoding="async" width="400" height="199" src="images/logo.png" alt="Artisan Coat" onerror="this.style.display='none'; this.parentNode.nextElementSibling.style.display='block'"></picture>
         <div class="footer-brand-text" style="display:none">Artisan <span>Coat</span></div>
         <p class="footer-tagline">Surface Design — Interior & Exterior<br>Serving the Greater Toronto Area.</p>
         <div class="footer-socials"><a href="https://www.facebook.com/share/14WhQhoxmxh/?mibextid=wwXIfr" class="social-btn" aria-label="Facebook" target="_blank" rel="noopener">fb</a>
@@ -611,8 +646,6 @@
   <a href="https://wa.me/14168898273" class="mcb-wa" target="_blank" rel="noopener">💬 WhatsApp</a>
 </div>
 <div class="lightbox"><span class="lightbox-close">&times;</span><img alt="Enlarged project photo — Artisan Coat surface resurfacing GTA"></div>
-<!-- Calendly popup widget JS -->
-<script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript" async></script>
 <script src="js/main.js"></script>
 
 <!-- Scroll to Top -->

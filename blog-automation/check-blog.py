@@ -45,7 +45,7 @@ for s in slugs:
     if s not in live:
         problems.append(f'manifest entry has no page: blog/{s}.html (move it to blog-automation/topics.json)')
 for s in live:
-    if s not in slugs:
+    if s not in slugs and s not in CONSOLIDATED:
         problems.append(f'live post missing from blog/posts.json: {s}')
 if len(set(slugs)) != len(slugs):
     problems.append('duplicate slugs in blog/posts.json')

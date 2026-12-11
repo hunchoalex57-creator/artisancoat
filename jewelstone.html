@@ -26,8 +26,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
-  <!-- Calendly popup widget -->
-  <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
+  <script>function acBook(){if(window.Calendly&&Calendly.initPopupWidget){Calendly.initPopupWidget({url:'https://calendly.com/artisancoat'});return false}acBook.go=1;acLoadCal();return false}function acLoadCal(){if(acLoadCal.d)return;acLoadCal.d=1;var l=document.createElement('link');l.rel='stylesheet';l.href='https://assets.calendly.com/assets/external/widget.css';document.head.appendChild(l);var s=document.createElement('script');s.src='https://assets.calendly.com/assets/external/widget.js';s.async=true;s.onload=function(){if(acBook.go){acBook.go=0;Calendly.initPopupWidget({url:'https://calendly.com/artisancoat'})}};s.onerror=function(){if(acBook.go)location.href='https://calendly.com/artisancoat'};document.head.appendChild(s)}['pointerover','touchstart','focusin'].forEach(function(e){document.addEventListener(e,function(v){if(v.target.closest&&v.target.closest('[onclick*="acBook"]'))acLoadCal()},{passive:true})});</script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -179,7 +178,7 @@
 <nav class="nav">
   <div class="nav-inner">
     <a href="/" class="nav-logo">
-      <img src="images/logo.png" alt="Artisan Coat" onerror="this.style.display='none'; this.nextElementSibling.style.display='block'">
+      <picture><source type="image/webp" srcset="images/logo.webp"><img decoding="async" width="400" height="199" src="images/logo.png" alt="Artisan Coat" onerror="this.style.display='none'; this.parentNode.nextElementSibling.style.display='block'"></picture>
       <span class="nav-logo-text" style="display:none">Artisan <span>Coat</span></span>
     </a>
     <ul class="nav-links">
@@ -190,7 +189,7 @@
       <li><a href="/blog/">Blog</a></li>
       <li><a href="contact.html">Contact</a></li>
     </ul>
-    <a href="" onclick="Calendly.initPopupWidget({url:'https://calendly.com/artisancoat'});return false;" class="btn btn-gold nav-cta">Free Estimate</a>
+    <a href="https://calendly.com/artisancoat" onclick="return acBook()" class="btn btn-gold nav-cta">Free Estimate</a>
     <button class="nav-toggle" aria-label="Open menu"><span></span><span></span><span></span></button>
   </div>
   <div class="nav-mobile">
@@ -208,7 +207,7 @@
     <h1>Jewelstone Repair &amp;<br><em>Resurfacing in Toronto</em></h1>
     <p class="hero-sub">Repair cracks, restore structure, and transform your porch, stairs, or pool deck — without demolishing what's already there. New color. New design. Same concrete.</p>
     <div class="hero-ctas">
-      <a href="" onclick="Calendly.initPopupWidget({url:'https://calendly.com/artisancoat'});return false;" class="btn btn-gold">Get a Free Estimate</a>
+      <a href="https://calendly.com/artisancoat" onclick="return acBook()" class="btn btn-gold">Get a Free Estimate</a>
       <a href="tel:4168898273" class="btn btn-outline-white">📞 416-889-8273</a>
     </div>
   </div>
@@ -230,7 +229,7 @@
         <p>Artisan Coat has been applying Jewelstone across the GTA for over 14 years. We know this material inside and out — how to prepare it properly, how to apply it precisely, and how to seal it so it lasts through everything a Canadian winter can throw at it.</p>
       </div>
       <div class="about-img">
-        <img src="images/js-what.jpg" alt="Close-up of Jewelstone stamped concrete texture finish" loading="lazy" onerror="this.style.background='linear-gradient(135deg,#252525,#333)'; this.style.minHeight='420px'">
+        <picture><source type="image/webp" srcset="images/js-what.webp"><img decoding="async" width="1000" height="1250" src="images/js-what.jpg" alt="Close-up of Jewelstone stamped concrete texture finish" loading="lazy" onerror="this.style.background='linear-gradient(135deg,#252525,#333)'; this.style.minHeight='420px'"></picture>
       </div>
     </div>
   </div>
@@ -278,22 +277,22 @@
     </div>
     <div class="ba-grid">
       <div class="ba-pair">
-        <img src="images/cracked-porch-before-resurfacing-toronto.jpg" alt="Before: crumbling porch stairs Toronto" loading="lazy" onerror="this.style.background='#2a2a2a'; this.style.minHeight='300px'">
+        <picture><source type="image/webp" srcset="images/cracked-porch-before-resurfacing-toronto.webp"><img decoding="async" width="1600" height="800" src="images/cracked-porch-before-resurfacing-toronto.jpg" alt="Before: crumbling porch stairs Toronto" loading="lazy" onerror="this.style.background='#2a2a2a'; this.style.minHeight='300px'"></picture>
         <span class="ba-label">Before</span>
         <span class="ba-caption">Severely cracked and peeling — Toronto</span>
       </div>
       <div class="ba-pair">
-        <img src="images/jewelstone-porch-after-resurfacing-toronto.jpg" alt="After: dark charcoal Jewelstone stairs with black railing Toronto" loading="lazy" onerror="this.style.background='#1a1a1a'; this.style.minHeight='300px'">
+        <picture><source type="image/webp" srcset="images/jewelstone-porch-after-resurfacing-toronto.webp"><img decoding="async" width="1600" height="900" src="images/jewelstone-porch-after-resurfacing-toronto.jpg" alt="After: dark charcoal Jewelstone stairs with black railing Toronto" loading="lazy" onerror="this.style.background='#1a1a1a'; this.style.minHeight='300px'"></picture>
         <span class="ba-label after">After</span>
         <span class="ba-caption">Dark charcoal Jewelstone — new color, new design, no demo</span>
       </div>
       <div class="ba-pair">
-        <img src="images/worn-concrete-steps-before-jewelstone.jpg" alt="Before: worn tan porch stairs" loading="lazy" onerror="this.style.background='#2a2a2a'; this.style.minHeight='300px'">
+        <picture><source type="image/webp" srcset="images/worn-concrete-steps-before-jewelstone.webp"><img decoding="async" width="1000" height="750" src="images/worn-concrete-steps-before-jewelstone.jpg" alt="Before: worn tan porch stairs" loading="lazy" onerror="this.style.background='#2a2a2a'; this.style.minHeight='300px'"></picture>
         <span class="ba-label">Before</span>
         <span class="ba-caption">Faded, worn stairs — needed full treatment</span>
       </div>
       <div class="ba-pair">
-        <img src="images/jewelstone-stamped-steps-after-toronto.jpg" alt="After: light gray stone-pattern Jewelstone grand staircase" loading="lazy" onerror="this.style.background='#1a1a1a'; this.style.minHeight='300px'">
+        <picture><source type="image/webp" srcset="images/jewelstone-stamped-steps-after-toronto.webp"><img decoding="async" width="1000" height="1333" src="images/jewelstone-stamped-steps-after-toronto.jpg" alt="After: light gray stone-pattern Jewelstone grand staircase" loading="lazy" onerror="this.style.background='#1a1a1a'; this.style.minHeight='300px'"></picture>
         <span class="ba-label after">After</span>
         <span class="ba-caption">Light gray stone-pattern Jewelstone — complete transformation</span>
       </div>
@@ -461,7 +460,7 @@
     <h2>Ready to Transform Your Porch?</h2>
     <p>Book a free on-site estimate. We'll assess your surface, show you color options, and give you a clear price — usually within 48 hours of your call.</p>
     <div class="cta-buttons">
-      <a href="" onclick="Calendly.initPopupWidget({url:'https://calendly.com/artisancoat'});return false;" class="btn btn-gold">Book Free Estimate</a>
+      <a href="https://calendly.com/artisancoat" onclick="return acBook()" class="btn btn-gold">Book Free Estimate</a>
       <a href="tel:4168898273" class="btn btn-outline-white">Call 416-889-8273</a>
       <a href="https://wa.me/14168898273" class="btn btn-outline-white" target="_blank" rel="noopener">💬 WhatsApp</a>
     </div>
@@ -500,7 +499,7 @@
       </a>
       <a class="blog-teaser-card" href="blog/stamped-concrete-overlay-toronto.html">
         <span class="blog-teaser-cat">Exterior Design</span>
-        <span class="blog-teaser-title">Stamped Concrete Overlays in Toronto: Patterns &amp; 2026 Costs</span>
+        <span class="blog-teaser-title">Stamped Concrete Overlays in Toronto: 2026 Patterns, Costs &amp; Why They're Replacing Pavers</span>
         <span class="blog-teaser-more">Read the guide &rarr;</span>
       </a>
       <a class="blog-teaser-card" href="blog/how-long-does-concrete-resurfacing-last-toronto.html">
@@ -534,7 +533,7 @@
   <div class="container">
     <div class="footer-grid">
       <div>
-        <img src="images/logo.png" alt="Artisan Coat" onerror="this.style.display='none'; this.nextElementSibling.style.display='block'">
+        <picture><source type="image/webp" srcset="images/logo.webp"><img decoding="async" width="400" height="199" src="images/logo.png" alt="Artisan Coat" onerror="this.style.display='none'; this.parentNode.nextElementSibling.style.display='block'"></picture>
         <div class="footer-brand-text" style="display:none">Artisan <span>Coat</span></div>
         <p class="footer-tagline">Surface Design — Interior & Exterior<br>Serving the Greater Toronto Area.</p>
         <div class="footer-socials"><a href="https://www.facebook.com/share/14WhQhoxmxh/?mibextid=wwXIfr" class="social-btn" aria-label="Facebook" target="_blank" rel="noopener">fb</a>
@@ -579,8 +578,6 @@
   <a href="https://wa.me/14168898273" class="mcb-wa" target="_blank" rel="noopener">💬 WhatsApp</a>
 </div>
 <div class="lightbox"><span class="lightbox-close">&times;</span><img alt="Enlarged project photo — Artisan Coat surface resurfacing GTA"></div>
-<!-- Calendly popup widget JS -->
-<script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript" async></script>
 <script src="js/main.js"></script>
 
 <!-- Scroll to Top -->

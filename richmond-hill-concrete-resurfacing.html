@@ -26,8 +26,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
-  <!-- Calendly popup widget -->
-  <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
+  <script>function acBook(){if(window.Calendly&&Calendly.initPopupWidget){Calendly.initPopupWidget({url:'https://calendly.com/artisancoat'});return false}acBook.go=1;acLoadCal();return false}function acLoadCal(){if(acLoadCal.d)return;acLoadCal.d=1;var l=document.createElement('link');l.rel='stylesheet';l.href='https://assets.calendly.com/assets/external/widget.css';document.head.appendChild(l);var s=document.createElement('script');s.src='https://assets.calendly.com/assets/external/widget.js';s.async=true;s.onload=function(){if(acBook.go){acBook.go=0;Calendly.initPopupWidget({url:'https://calendly.com/artisancoat'})}};s.onerror=function(){if(acBook.go)location.href='https://calendly.com/artisancoat'};document.head.appendChild(s)}['pointerover','touchstart','focusin'].forEach(function(e){document.addEventListener(e,function(v){if(v.target.closest&&v.target.closest('[onclick*="acBook"]'))acLoadCal()},{passive:true})});</script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -179,7 +178,7 @@
 <nav class="nav">
   <div class="nav-inner">
     <a href="/" class="nav-logo">
-      <img src="images/logo.png" alt="Artisan Coat" onerror="this.style.display='none'; this.nextElementSibling.style.display='block'">
+      <picture><source type="image/webp" srcset="images/logo.webp"><img decoding="async" width="400" height="199" src="images/logo.png" alt="Artisan Coat" onerror="this.style.display='none'; this.parentNode.nextElementSibling.style.display='block'"></picture>
       <span class="nav-logo-text" style="display:none">Artisan <span>Coat</span></span>
     </a>
     <ul class="nav-links">
@@ -190,7 +189,7 @@
       <li><a href="/blog/">Blog</a></li>
       <li><a href="contact.html">Contact</a></li>
     </ul>
-    <a href="" onclick="Calendly.initPopupWidget({url:'https://calendly.com/artisancoat'});return false;" class="btn btn-gold nav-cta">Free Estimate</a>
+    <a href="https://calendly.com/artisancoat" onclick="return acBook()" class="btn btn-gold nav-cta">Free Estimate</a>
     <button class="nav-toggle" aria-label="Open menu"><span></span><span></span><span></span></button>
   </div>
   <div class="nav-mobile">
@@ -207,7 +206,7 @@
     <h1>Concrete Resurfacing<br>in <em>Richmond Hill</em></h1>
     <p class="hero-sub">Decorative concrete resurfacing, microcement and repair for Richmond Hill homes, from Mill Pond and the Yonge Street core up to Oak Ridges. Sloped driveways, long entry stairs and big patios get a new surface over the existing concrete, without demolition.</p>
     <div class="hero-ctas">
-      <a href="" onclick="Calendly.initPopupWidget({url:'https://calendly.com/artisancoat'});return false;" class="btn btn-gold">Get a Free Estimate</a>
+      <a href="https://calendly.com/artisancoat" onclick="return acBook()" class="btn btn-gold">Get a Free Estimate</a>
       <a href="tel:4168898273" class="btn btn-outline-white">📞 416-889-8273</a>
     </div>
   </div>
@@ -229,7 +228,7 @@
     <!-- Service 1: Decorative Concrete -->
     <div class="split-row" style="margin-bottom:72px;">
       <div>
-        <img src="images/jewelstone-resurfacing-service-toronto.jpg" alt="Decorative concrete resurfacing Richmond Hill" loading="lazy" style="width:100%; height:380px; object-fit:cover; border-radius:3px; box-shadow:0 8px 40px rgba(0,0,0,0.14);" onerror="this.style.background='linear-gradient(135deg,#252525,#333)'; this.style.display='block'">
+        <picture><source type="image/webp" srcset="images/jewelstone-resurfacing-service-toronto.webp"><img decoding="async" width="1000" height="562" src="images/jewelstone-resurfacing-service-toronto.jpg" alt="Decorative concrete resurfacing Richmond Hill" loading="lazy" style="width:100%; height:380px; object-fit:cover; border-radius:3px; box-shadow:0 8px 40px rgba(0,0,0,0.14);" onerror="this.style.background='linear-gradient(135deg,#252525,#333)'; this.style.display='block'"></picture>
       </div>
       <div>
         <span class="eyebrow">Exterior · Most Popular</span>
@@ -243,14 +242,14 @@
           <li style="font-size:0.9rem; color:var(--charcoal); display:flex; gap:10px;"><span style="color:var(--gold);">✓</span> Far less disruption than a tear-out</li>
           <li style="font-size:0.9rem; color:var(--charcoal); display:flex; gap:10px;"><span style="color:var(--gold);">✓</span> Covered by our 3-year warranty</li>
         </ul>
-        <a href="" onclick="Calendly.initPopupWidget({url:'https://calendly.com/artisancoat'});return false;" class="btn btn-gold">Get a Free Estimate in Richmond Hill</a>
+        <a href="https://calendly.com/artisancoat" onclick="return acBook()" class="btn btn-gold">Get a Free Estimate in Richmond Hill</a>
       </div>
     </div>
 
     <!-- Service 2: Microcement -->
     <div class="split-row" style="margin-bottom:72px;">
       <div style="order:2;">
-        <img src="images/microcement-installation-service-toronto.jpg" alt="Microcement floor installation Richmond Hill" loading="lazy" style="width:100%; height:380px; object-fit:cover; border-radius:3px; box-shadow:0 8px 40px rgba(0,0,0,0.14);" onerror="this.style.background='linear-gradient(135deg,#252525,#333)'; this.style.display='block'">
+        <picture><source type="image/webp" srcset="images/microcement-installation-service-toronto.webp"><img decoding="async" width="1000" height="1000" src="images/microcement-installation-service-toronto.jpg" alt="Microcement floor installation Richmond Hill" loading="lazy" style="width:100%; height:380px; object-fit:cover; border-radius:3px; box-shadow:0 8px 40px rgba(0,0,0,0.14);" onerror="this.style.background='linear-gradient(135deg,#252525,#333)'; this.style.display='block'"></picture>
       </div>
       <div style="order:1;">
         <span class="eyebrow">Interior & Exterior</span>
@@ -269,7 +268,7 @@
     <!-- Service 3: Pool Deck -->
     <div class="split-row" style="margin-bottom:72px;">
       <div>
-        <img src="images/pool-deck-resurfacing-toronto-gta.jpg" alt="Pool deck resurfacing Richmond Hill" loading="lazy" style="width:100%; height:380px; object-fit:cover; border-radius:3px; box-shadow:0 8px 40px rgba(0,0,0,0.14);" onerror="this.style.background='linear-gradient(135deg,#252525,#333)'; this.style.display='block'">
+        <picture><source type="image/webp" srcset="images/pool-deck-resurfacing-toronto-gta.webp"><img decoding="async" width="900" height="1600" src="images/pool-deck-resurfacing-toronto-gta.jpg" alt="Pool deck resurfacing Richmond Hill" loading="lazy" style="width:100%; height:380px; object-fit:cover; border-radius:3px; box-shadow:0 8px 40px rgba(0,0,0,0.14);" onerror="this.style.background='linear-gradient(135deg,#252525,#333)'; this.style.display='block'"></picture>
       </div>
       <div>
         <span class="eyebrow">Exterior</span>
@@ -281,14 +280,14 @@
           <li style="font-size:0.9rem; color:var(--charcoal); display:flex; gap:10px;"><span style="color:var(--gold);">✓</span> UV-stable colour for full sun</li>
           <li style="font-size:0.9rem; color:var(--charcoal); display:flex; gap:10px;"><span style="color:var(--gold);">✓</span> No excavation, so gardens and fences stay put</li>
         </ul>
-        <a href="" onclick="Calendly.initPopupWidget({url:'https://calendly.com/artisancoat'});return false;" class="btn btn-gold">Get a Pool Deck Quote</a>
+        <a href="https://calendly.com/artisancoat" onclick="return acBook()" class="btn btn-gold">Get a Pool Deck Quote</a>
       </div>
     </div>
 
     <!-- Service 4: Porch & Patio -->
     <div class="split-row" style="margin-bottom:72px;">
       <div style="order:2;">
-        <img src="images/porch-patio-resurfacing-toronto.jpg" alt="Porch and patio resurfacing Richmond Hill" loading="lazy" style="width:100%; height:380px; object-fit:cover; border-radius:3px; box-shadow:0 8px 40px rgba(0,0,0,0.14);" onerror="this.style.background='linear-gradient(135deg,#252525,#333)'; this.style.display='block'">
+        <picture><source type="image/webp" srcset="images/porch-patio-resurfacing-toronto.webp"><img decoding="async" width="900" height="1600" src="images/porch-patio-resurfacing-toronto.jpg" alt="Porch and patio resurfacing Richmond Hill" loading="lazy" style="width:100%; height:380px; object-fit:cover; border-radius:3px; box-shadow:0 8px 40px rgba(0,0,0,0.14);" onerror="this.style.background='linear-gradient(135deg,#252525,#333)'; this.style.display='block'"></picture>
       </div>
       <div style="order:1;">
         <span class="eyebrow">Exterior</span>
@@ -300,14 +299,14 @@
           <li style="font-size:0.9rem; color:var(--charcoal); display:flex; gap:10px;"><span style="color:var(--gold);">✓</span> Patios and side paths in the same pattern</li>
           <li style="font-size:0.9rem; color:var(--charcoal); display:flex; gap:10px;"><span style="color:var(--gold);">✓</span> Most porches and patios finished in 1–2 days</li>
         </ul>
-        <a href="" onclick="Calendly.initPopupWidget({url:'https://calendly.com/artisancoat'});return false;" class="btn btn-gold">Book a Free Estimate</a>
+        <a href="https://calendly.com/artisancoat" onclick="return acBook()" class="btn btn-gold">Book a Free Estimate</a>
       </div>
     </div>
 
     <!-- Service 5: Concrete Repairs -->
     <div class="split-row">
       <div>
-        <img src="images/concrete-restoration-toronto-gta.jpg" alt="Concrete repair and sealing Richmond Hill" loading="lazy" style="width:100%; height:380px; object-fit:cover; border-radius:3px; box-shadow:0 8px 40px rgba(0,0,0,0.14);" onerror="this.style.background='linear-gradient(135deg,#252525,#333)'; this.style.display='block'">
+        <picture><source type="image/webp" srcset="images/concrete-restoration-toronto-gta.webp"><img decoding="async" width="900" height="1600" src="images/concrete-restoration-toronto-gta.jpg" alt="Concrete repair and sealing Richmond Hill" loading="lazy" style="width:100%; height:380px; object-fit:cover; border-radius:3px; box-shadow:0 8px 40px rgba(0,0,0,0.14);" onerror="this.style.background='linear-gradient(135deg,#252525,#333)'; this.style.display='block'"></picture>
       </div>
       <div>
         <span class="eyebrow">Repair & Protection</span>
@@ -319,7 +318,7 @@
           <li style="font-size:0.9rem; color:var(--charcoal); display:flex; gap:10px;"><span style="color:var(--gold);">✓</span> Stains to freshen faded concrete</li>
           <li style="font-size:0.9rem; color:var(--charcoal); display:flex; gap:10px;"><span style="color:var(--gold);">✓</span> Repairs to coatings other contractors applied</li>
         </ul>
-        <a href="" onclick="Calendly.initPopupWidget({url:'https://calendly.com/artisancoat'});return false;" class="btn btn-gold">Get a Free Assessment</a>
+        <a href="https://calendly.com/artisancoat" onclick="return acBook()" class="btn btn-gold">Get a Free Assessment</a>
       </div>
     </div>
   </div>
@@ -413,7 +412,7 @@
     <h2>Free Estimate in Richmond Hill</h2>
     <p>Book a free visit and we will walk the property with you. You get a clear written price and a straight opinion on whether resurfacing is the right call.</p>
     <div class="cta-buttons">
-      <a href="" onclick="Calendly.initPopupWidget({url:'https://calendly.com/artisancoat'});return false;" class="btn btn-gold">Book Free Estimate</a>
+      <a href="https://calendly.com/artisancoat" onclick="return acBook()" class="btn btn-gold">Book Free Estimate</a>
       <a href="tel:4168898273" class="btn btn-outline-white">Call 416-889-8273</a>
       <a href="https://wa.me/14168898273" class="btn btn-outline-white" target="_blank" rel="noopener">💬 WhatsApp</a>
     </div>
@@ -441,7 +440,7 @@
   <div class="container">
     <div class="footer-grid">
       <div>
-        <img src="images/logo.png" alt="Artisan Coat" onerror="this.style.display='none'; this.nextElementSibling.style.display='block'">
+        <picture><source type="image/webp" srcset="images/logo.webp"><img decoding="async" width="400" height="199" src="images/logo.png" alt="Artisan Coat" onerror="this.style.display='none'; this.parentNode.nextElementSibling.style.display='block'"></picture>
         <div class="footer-brand-text" style="display:none">Artisan <span>Coat</span></div>
         <p class="footer-tagline">Surface Design — Interior & Exterior<br>Serving the Greater Toronto Area.</p>
         <div class="footer-socials"><a href="https://www.facebook.com/share/14WhQhoxmxh/?mibextid=wwXIfr" class="social-btn" aria-label="Facebook" target="_blank" rel="noopener">fb</a>
@@ -490,8 +489,6 @@
   <a href="https://wa.me/14168898273" class="mcb-wa" target="_blank" rel="noopener">💬 WhatsApp</a>
 </div>
 <div class="lightbox"><span class="lightbox-close">&times;</span><img alt="Enlarged project photo — Artisan Coat surface resurfacing Richmond Hill"></div>
-<!-- Calendly popup widget JS -->
-<script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript" async></script>
 <script src="js/main.js"></script>
 
 <!-- Scroll to Top -->

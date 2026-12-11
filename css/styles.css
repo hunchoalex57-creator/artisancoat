@@ -35,6 +35,7 @@ body {
   overflow-x: hidden;
 }
 img { max-width: 100%; height: auto; display: block; }
+picture { display: contents; }
 a { text-decoration: none; color: inherit; transition: color var(--ease); }
 ul { list-style: none; }
 button { border: none; background: none; cursor: pointer; font-family: inherit; }
@@ -625,7 +626,7 @@ button { border: none; background: none; cursor: pointer; font-family: inherit; 
   /* Stack image above text; the inline order:1/2 that alternates rows on desktop is reset here */
   .split-row { grid-template-columns: 1fr; gap: 28px; }
   .split-row > * { order: 0 !important; }
-  .split-row > div > img { height: 280px !important; }
+  .split-row > div > img, .split-row > div > picture > img { height: 280px !important; }
   /* stats-band: tablet — keep row but tighten padding */
   .stat-block { padding: 36px 12px; }
   .stat-count { font-size: clamp(2.8rem, 5vw, 4rem); }

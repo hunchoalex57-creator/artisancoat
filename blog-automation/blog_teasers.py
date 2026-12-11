@@ -96,6 +96,63 @@ def render(page):
     return block(title, slugs)
 
 
+HUB_START = '<!-- MICROCEMENT HUB START -->'
+HUB_END = '<!-- MICROCEMENT HUB END -->'
+
+
+def hub_block():
+    """Every microcement guide, linked from microcement.html (the hub page)."""
+    items = []
+    for p in POSTS:
+        if 'microcement' not in p['slug']:
+            continue
+        if not os.path.exists(os.path.join(ROOT, 'blog', p['slug'] + '.html')):
+            continue
+        items.append(f'        <li><a href="blog/{p["slug"]}.html">{html.escape(p["title"], quote=False)}</a></li>\n')
+    return f'''{HUB_START}
+<section class="section" aria-labelledby="mc-hub-heading">
+  <style>
+    .mc-hub-list {{ columns:2; column-gap:40px; list-style:none; padding:0; margin:0 auto; max-width:1000px; }}
+    @media (max-width:700px) {{ .mc-hub-list {{ columns:1; }} }}
+    .mc-hub-list li {{ break-inside:avoid; padding:9px 0; border-bottom:1px solid #e5e0d6; }}
+    .mc-hub-list a {{ font-family:'Inter',sans-serif; font-size:.92rem; color:#222; text-decoration:none; }}
+    .mc-hub-list a:hover {{ color:var(--gold); }}
+  </style>
+  <div class="container">
+    <div class="section-header">
+      <span class="eyebrow">Microcement Guides</span>
+      <h2 class="section-title" id="mc-hub-heading">Every Microcement Guide, by Room and Topic</h2>
+    </div>
+    <ul class="mc-hub-list">
+{''.join(items)}    </ul>
+  </div>
+</section>
+{HUB_END}
+'''
+
+
+def sync_hub(check):
+    path = os.path.join(ROOT, 'microcement.html')
+    h = open(path, encoding='utf-8').read()
+    new = hub_block()
+    if HUB_START in h:
+        cur = h[h.index(HUB_START):h.index(HUB_END) + len(HUB_END) + 1]
+        if cur == new:
+            return True
+        if check:
+            return False
+        h = h.replace(cur, new)
+    else:
+        if check:
+            return False
+        if ANCHOR not in h:
+            raise SystemExit(f'microcement.html: no {ANCHOR} anchor')
+        h = h.replace(ANCHOR, new + ANCHOR, 1)
+    open(path, 'w', encoding='utf-8').write(h)
+    print('updated microcement hub')
+    return True
+
+
 def main():
     check = '--check' in sys.argv
     stale = []
@@ -118,6 +175,8 @@ def main():
             h = h.replace(ANCHOR, new + ANCHOR, 1)
         open(path, 'w', encoding='utf-8').write(h)
         print('updated', page)
+    if not sync_hub(check):
+        stale.append('microcement.html (hub)')
     if check:
         if stale:
             print('stale blog teaser blocks:', ', '.join(stale)); sys.exit(1)

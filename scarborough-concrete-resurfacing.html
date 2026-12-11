@@ -26,8 +26,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
-  <!-- Calendly popup widget -->
-  <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
+  <script>function acBook(){if(window.Calendly&&Calendly.initPopupWidget){Calendly.initPopupWidget({url:'https://calendly.com/artisancoat'});return false}acBook.go=1;acLoadCal();return false}function acLoadCal(){if(acLoadCal.d)return;acLoadCal.d=1;var l=document.createElement('link');l.rel='stylesheet';l.href='https://assets.calendly.com/assets/external/widget.css';document.head.appendChild(l);var s=document.createElement('script');s.src='https://assets.calendly.com/assets/external/widget.js';s.async=true;s.onload=function(){if(acBook.go){acBook.go=0;Calendly.initPopupWidget({url:'https://calendly.com/artisancoat'})}};s.onerror=function(){if(acBook.go)location.href='https://calendly.com/artisancoat'};document.head.appendChild(s)}['pointerover','touchstart','focusin'].forEach(function(e){document.addEventListener(e,function(v){if(v.target.closest&&v.target.closest('[onclick*="acBook"]'))acLoadCal()},{passive:true})});</script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -179,7 +178,7 @@
 <nav class="nav">
   <div class="nav-inner">
     <a href="/" class="nav-logo">
-      <img src="images/logo.png" alt="Artisan Coat" onerror="this.style.display='none'; this.nextElementSibling.style.display='block'">
+      <picture><source type="image/webp" srcset="images/logo.webp"><img decoding="async" width="400" height="199" src="images/logo.png" alt="Artisan Coat" onerror="this.style.display='none'; this.parentNode.nextElementSibling.style.display='block'"></picture>
       <span class="nav-logo-text" style="display:none">Artisan <span>Coat</span></span>
     </a>
     <ul class="nav-links">
@@ -190,7 +189,7 @@
       <li><a href="/blog/">Blog</a></li>
       <li><a href="contact.html">Contact</a></li>
     </ul>
-    <a href="" onclick="Calendly.initPopupWidget({url:'https://calendly.com/artisancoat'});return false;" class="btn btn-gold nav-cta">Free Estimate</a>
+    <a href="https://calendly.com/artisancoat" onclick="return acBook()" class="btn btn-gold nav-cta">Free Estimate</a>
     <button class="nav-toggle" aria-label="Open menu"><span></span><span></span><span></span></button>
   </div>
   <div class="nav-mobile">
@@ -207,7 +206,7 @@
     <h1>Concrete Resurfacing<br>in <em>Scarborough</em></h1>
     <p class="hero-sub">Resurfacing for the steps, porches, walkways and patios on Scarborough homes, plus microcement floors and walls inside. We repair and refinish the concrete you already have, from Birch Cliff and the Bluffs to Agincourt and Malvern.</p>
     <div class="hero-ctas">
-      <a href="" onclick="Calendly.initPopupWidget({url:'https://calendly.com/artisancoat'});return false;" class="btn btn-gold">Get a Free Estimate</a>
+      <a href="https://calendly.com/artisancoat" onclick="return acBook()" class="btn btn-gold">Get a Free Estimate</a>
       <a href="tel:4168898273" class="btn btn-outline-white">📞 416-889-8273</a>
     </div>
   </div>
@@ -229,7 +228,7 @@
     <!-- Service 1: Decorative Concrete -->
     <div class="split-row" style="margin-bottom:72px;">
       <div>
-        <img src="images/jewelstone-resurfacing-service-toronto.jpg" alt="Decorative concrete resurfacing Scarborough" loading="lazy" style="width:100%; height:380px; object-fit:cover; border-radius:3px; box-shadow:0 8px 40px rgba(0,0,0,0.14);" onerror="this.style.background='linear-gradient(135deg,#252525,#333)'; this.style.display='block'">
+        <picture><source type="image/webp" srcset="images/jewelstone-resurfacing-service-toronto.webp"><img decoding="async" width="1000" height="562" src="images/jewelstone-resurfacing-service-toronto.jpg" alt="Decorative concrete resurfacing Scarborough" loading="lazy" style="width:100%; height:380px; object-fit:cover; border-radius:3px; box-shadow:0 8px 40px rgba(0,0,0,0.14);" onerror="this.style.background='linear-gradient(135deg,#252525,#333)'; this.style.display='block'"></picture>
       </div>
       <div>
         <span class="eyebrow">Exterior · Most Popular</span>
@@ -243,14 +242,14 @@
           <li style="font-size:0.9rem; color:var(--charcoal); display:flex; gap:10px;"><span style="color:var(--gold);">✓</span> Much less mess than breaking out old steps</li>
           <li style="font-size:0.9rem; color:var(--charcoal); display:flex; gap:10px;"><span style="color:var(--gold);">✓</span> Protected by our 3-year warranty</li>
         </ul>
-        <a href="" onclick="Calendly.initPopupWidget({url:'https://calendly.com/artisancoat'});return false;" class="btn btn-gold">Get a Free Estimate in Scarborough</a>
+        <a href="https://calendly.com/artisancoat" onclick="return acBook()" class="btn btn-gold">Get a Free Estimate in Scarborough</a>
       </div>
     </div>
 
     <!-- Service 2: Microcement -->
     <div class="split-row" style="margin-bottom:72px;">
       <div style="order:2;">
-        <img src="images/microcement-installation-service-toronto.jpg" alt="Microcement floor installation Scarborough" loading="lazy" style="width:100%; height:380px; object-fit:cover; border-radius:3px; box-shadow:0 8px 40px rgba(0,0,0,0.14);" onerror="this.style.background='linear-gradient(135deg,#252525,#333)'; this.style.display='block'">
+        <picture><source type="image/webp" srcset="images/microcement-installation-service-toronto.webp"><img decoding="async" width="1000" height="1000" src="images/microcement-installation-service-toronto.jpg" alt="Microcement floor installation Scarborough" loading="lazy" style="width:100%; height:380px; object-fit:cover; border-radius:3px; box-shadow:0 8px 40px rgba(0,0,0,0.14);" onerror="this.style.background='linear-gradient(135deg,#252525,#333)'; this.style.display='block'"></picture>
       </div>
       <div style="order:1;">
         <span class="eyebrow">Interior & Exterior</span>
@@ -269,7 +268,7 @@
     <!-- Service 3: Pool Deck -->
     <div class="split-row" style="margin-bottom:72px;">
       <div>
-        <img src="images/pool-deck-resurfacing-toronto-gta.jpg" alt="Pool deck resurfacing Scarborough" loading="lazy" style="width:100%; height:380px; object-fit:cover; border-radius:3px; box-shadow:0 8px 40px rgba(0,0,0,0.14);" onerror="this.style.background='linear-gradient(135deg,#252525,#333)'; this.style.display='block'">
+        <picture><source type="image/webp" srcset="images/pool-deck-resurfacing-toronto-gta.webp"><img decoding="async" width="900" height="1600" src="images/pool-deck-resurfacing-toronto-gta.jpg" alt="Pool deck resurfacing Scarborough" loading="lazy" style="width:100%; height:380px; object-fit:cover; border-radius:3px; box-shadow:0 8px 40px rgba(0,0,0,0.14);" onerror="this.style.background='linear-gradient(135deg,#252525,#333)'; this.style.display='block'"></picture>
       </div>
       <div>
         <span class="eyebrow">Exterior</span>
@@ -281,14 +280,14 @@
           <li style="font-size:0.9rem; color:var(--charcoal); display:flex; gap:10px;"><span style="color:var(--gold);">✓</span> Colour that stands up to full sun</li>
           <li style="font-size:0.9rem; color:var(--charcoal); display:flex; gap:10px;"><span style="color:var(--gold);">✓</span> No digging in the backyard</li>
         </ul>
-        <a href="" onclick="Calendly.initPopupWidget({url:'https://calendly.com/artisancoat'});return false;" class="btn btn-gold">Get a Pool Deck Quote</a>
+        <a href="https://calendly.com/artisancoat" onclick="return acBook()" class="btn btn-gold">Get a Pool Deck Quote</a>
       </div>
     </div>
 
     <!-- Service 4: Porch & Patio -->
     <div class="split-row" style="margin-bottom:72px;">
       <div style="order:2;">
-        <img src="images/porch-patio-resurfacing-toronto.jpg" alt="Porch and patio resurfacing Scarborough" loading="lazy" style="width:100%; height:380px; object-fit:cover; border-radius:3px; box-shadow:0 8px 40px rgba(0,0,0,0.14);" onerror="this.style.background='linear-gradient(135deg,#252525,#333)'; this.style.display='block'">
+        <picture><source type="image/webp" srcset="images/porch-patio-resurfacing-toronto.webp"><img decoding="async" width="900" height="1600" src="images/porch-patio-resurfacing-toronto.jpg" alt="Porch and patio resurfacing Scarborough" loading="lazy" style="width:100%; height:380px; object-fit:cover; border-radius:3px; box-shadow:0 8px 40px rgba(0,0,0,0.14);" onerror="this.style.background='linear-gradient(135deg,#252525,#333)'; this.style.display='block'"></picture>
       </div>
       <div style="order:1;">
         <span class="eyebrow">Exterior</span>
@@ -300,14 +299,14 @@
           <li style="font-size:0.9rem; color:var(--charcoal); display:flex; gap:10px;"><span style="color:var(--gold);">✓</span> Plain, textured or patterned finishes</li>
           <li style="font-size:0.9rem; color:var(--charcoal); display:flex; gap:10px;"><span style="color:var(--gold);">✓</span> Most porch jobs done in 1–2 days</li>
         </ul>
-        <a href="" onclick="Calendly.initPopupWidget({url:'https://calendly.com/artisancoat'});return false;" class="btn btn-gold">Book a Free Estimate</a>
+        <a href="https://calendly.com/artisancoat" onclick="return acBook()" class="btn btn-gold">Book a Free Estimate</a>
       </div>
     </div>
 
     <!-- Service 5: Concrete Repairs -->
     <div class="split-row">
       <div>
-        <img src="images/concrete-restoration-toronto-gta.jpg" alt="Concrete repair and sealing Scarborough" loading="lazy" style="width:100%; height:380px; object-fit:cover; border-radius:3px; box-shadow:0 8px 40px rgba(0,0,0,0.14);" onerror="this.style.background='linear-gradient(135deg,#252525,#333)'; this.style.display='block'">
+        <picture><source type="image/webp" srcset="images/concrete-restoration-toronto-gta.webp"><img decoding="async" width="900" height="1600" src="images/concrete-restoration-toronto-gta.jpg" alt="Concrete repair and sealing Scarborough" loading="lazy" style="width:100%; height:380px; object-fit:cover; border-radius:3px; box-shadow:0 8px 40px rgba(0,0,0,0.14);" onerror="this.style.background='linear-gradient(135deg,#252525,#333)'; this.style.display='block'"></picture>
       </div>
       <div>
         <span class="eyebrow">Repair & Protection</span>
@@ -319,7 +318,7 @@
           <li style="font-size:0.9rem; color:var(--charcoal); display:flex; gap:10px;"><span style="color:var(--gold);">✓</span> Sealing to slow salt and water damage</li>
           <li style="font-size:0.9rem; color:var(--charcoal); display:flex; gap:10px;"><span style="color:var(--gold);">✓</span> Fixes for coatings other contractors applied</li>
         </ul>
-        <a href="" onclick="Calendly.initPopupWidget({url:'https://calendly.com/artisancoat'});return false;" class="btn btn-gold">Get a Free Assessment</a>
+        <a href="https://calendly.com/artisancoat" onclick="return acBook()" class="btn btn-gold">Get a Free Assessment</a>
       </div>
     </div>
   </div>
@@ -336,8 +335,8 @@
     </div>
     <div class="split-row" style="margin-bottom:0px;">
       <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px;">
-        <figure style="margin:0;"><img src="images/gal-scarborough-steps-before.jpg" alt="Scarborough concrete front steps before resurfacing, stained and weathered with algae and worn edges beside an iron railing" width="1100" height="825" loading="lazy" style="width:100%; height:auto; display:block; border-radius:3px; box-shadow:0 8px 40px rgba(0,0,0,0.14);"><figcaption style="font-size:0.8rem; color:var(--mid-gray); margin-top:8px; text-align:center;">Before: weathered steps</figcaption></figure>
-        <figure style="margin:0;"><img src="images/gal-scarborough-steps-after.jpg" alt="Same Scarborough steps after resurfacing in a light grey stone-look finish with scored joints on each tread" width="1100" height="825" loading="lazy" style="width:100%; height:auto; display:block; border-radius:3px; box-shadow:0 8px 40px rgba(0,0,0,0.14);"><figcaption style="font-size:0.8rem; color:var(--mid-gray); margin-top:8px; text-align:center;">After: stone-look finish</figcaption></figure>
+        <figure style="margin:0;"><picture><source type="image/webp" srcset="images/gal-scarborough-steps-before.webp"><img decoding="async" src="images/gal-scarborough-steps-before.jpg" alt="Scarborough concrete front steps before resurfacing, stained and weathered with algae and worn edges beside an iron railing" width="1100" height="825" loading="lazy" style="width:100%; height:auto; display:block; border-radius:3px; box-shadow:0 8px 40px rgba(0,0,0,0.14);"></picture><figcaption style="font-size:0.8rem; color:var(--mid-gray); margin-top:8px; text-align:center;">Before: weathered steps</figcaption></figure>
+        <figure style="margin:0;"><picture><source type="image/webp" srcset="images/gal-scarborough-steps-after.webp"><img decoding="async" src="images/gal-scarborough-steps-after.jpg" alt="Same Scarborough steps after resurfacing in a light grey stone-look finish with scored joints on each tread" width="1100" height="825" loading="lazy" style="width:100%; height:auto; display:block; border-radius:3px; box-shadow:0 8px 40px rgba(0,0,0,0.14);"></picture><figcaption style="font-size:0.8rem; color:var(--mid-gray); margin-top:8px; text-align:center;">After: stone-look finish</figcaption></figure>
       </div>
       <div>
         <h3 style="font-family:var(--font-heading); font-size:1.45rem; font-weight:600; color:var(--charcoal); margin-bottom:12px; line-height:1.25;">Worn front steps to stone-look treads</h3>
@@ -406,7 +405,7 @@
     <h2>Free Estimate in Scarborough</h2>
     <p>Tell us about your steps, porch or floor and we will visit anywhere in Scarborough at no charge. You will get a straight answer on what needs fixing and a written price.</p>
     <div class="cta-buttons">
-      <a href="" onclick="Calendly.initPopupWidget({url:'https://calendly.com/artisancoat'});return false;" class="btn btn-gold">Book Free Estimate</a>
+      <a href="https://calendly.com/artisancoat" onclick="return acBook()" class="btn btn-gold">Book Free Estimate</a>
       <a href="tel:4168898273" class="btn btn-outline-white">Call 416-889-8273</a>
       <a href="https://wa.me/14168898273" class="btn btn-outline-white" target="_blank" rel="noopener">💬 WhatsApp</a>
     </div>
@@ -434,7 +433,7 @@
   <div class="container">
     <div class="footer-grid">
       <div>
-        <img src="images/logo.png" alt="Artisan Coat" onerror="this.style.display='none'; this.nextElementSibling.style.display='block'">
+        <picture><source type="image/webp" srcset="images/logo.webp"><img decoding="async" width="400" height="199" src="images/logo.png" alt="Artisan Coat" onerror="this.style.display='none'; this.parentNode.nextElementSibling.style.display='block'"></picture>
         <div class="footer-brand-text" style="display:none">Artisan <span>Coat</span></div>
         <p class="footer-tagline">Surface Design — Interior & Exterior<br>Serving the Greater Toronto Area.</p>
         <div class="footer-socials"><a href="https://www.facebook.com/share/14WhQhoxmxh/?mibextid=wwXIfr" class="social-btn" aria-label="Facebook" target="_blank" rel="noopener">fb</a>
@@ -483,8 +482,6 @@
   <a href="https://wa.me/14168898273" class="mcb-wa" target="_blank" rel="noopener">💬 WhatsApp</a>
 </div>
 <div class="lightbox"><span class="lightbox-close">&times;</span><img alt="Enlarged project photo — Artisan Coat surface resurfacing Scarborough"></div>
-<!-- Calendly popup widget JS -->
-<script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript" async></script>
 <script src="js/main.js"></script>
 
 <!-- Scroll to Top -->

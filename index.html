@@ -28,8 +28,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
-  <!-- Calendly popup widget -->
-  <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
+  <script>function acBook(){if(window.Calendly&&Calendly.initPopupWidget){Calendly.initPopupWidget({url:'https://calendly.com/artisancoat'});return false}acBook.go=1;acLoadCal();return false}function acLoadCal(){if(acLoadCal.d)return;acLoadCal.d=1;var l=document.createElement('link');l.rel='stylesheet';l.href='https://assets.calendly.com/assets/external/widget.css';document.head.appendChild(l);var s=document.createElement('script');s.src='https://assets.calendly.com/assets/external/widget.js';s.async=true;s.onload=function(){if(acBook.go){acBook.go=0;Calendly.initPopupWidget({url:'https://calendly.com/artisancoat'})}};s.onerror=function(){if(acBook.go)location.href='https://calendly.com/artisancoat'};document.head.appendChild(s)}['pointerover','touchstart','focusin'].forEach(function(e){document.addEventListener(e,function(v){if(v.target.closest&&v.target.closest('[onclick*="acBook"]'))acLoadCal()},{passive:true})});</script>
   <link rel="preload" as="image" href="images/decorative-concrete-driveway-resurfacing-toronto.jpg" fetchpriority="high">
   <!-- Google Analytics -->
   <!-- Schema: LocalBusiness -->
@@ -81,8 +80,8 @@
 <nav class="nav" role="navigation" aria-label="Main navigation">
   <div class="nav-inner">
     <a href="/" class="nav-logo" aria-label="Artisan Coat Home">
-      <img src="images/logo.png" width="400" height="199" alt="Artisan Coat — Surface Design Interior & Exterior"
-           onerror="this.style.display='none'; this.nextElementSibling.style.display='block'">
+      <picture><source type="image/webp" srcset="images/logo.webp"><img decoding="async" src="images/logo.png" width="400" height="199" alt="Artisan Coat — Surface Design Interior & Exterior"
+           onerror="this.style.display='none'; this.parentNode.nextElementSibling.style.display='block'"></picture>
       <span class="nav-logo-text" style="display:none">Artisan <span>Coat</span></span>
     </a>
     <ul class="nav-links" role="list">
@@ -93,7 +92,7 @@
       <li><a href="/blog/">Blog</a></li>
       <li><a href="contact.html">Contact</a></li>
     </ul>
-    <a href="" onclick="Calendly.initPopupWidget({url:'https://calendly.com/artisancoat'});return false;" class="btn btn-gold nav-cta">Free Estimate</a>
+    <a href="https://calendly.com/artisancoat" onclick="return acBook()" class="btn btn-gold nav-cta">Free Estimate</a>
     <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
       <span></span><span></span><span></span>
     </button>
@@ -118,7 +117,7 @@
     <p class="hero-title">Don't Replace It —<br><em>Resurface It.</em></p>
     <p class="hero-sub">We identify the issue, prepare the surface properly, and apply the right finish for your specific situation — decorative concrete, microcement, sealing, staining, and more. No demolition. No shortcuts. Done right the first time.</p>
     <div class="hero-ctas">
-      <a href="" onclick="Calendly.initPopupWidget({url:'https://calendly.com/artisancoat'});return false;" class="btn btn-gold">Book a Free Estimate</a>
+      <a href="https://calendly.com/artisancoat" onclick="return acBook()" class="btn btn-gold">Book a Free Estimate</a>
       <a href="tel:4168898273" class="btn btn-outline-white">📞 416-889-8273</a>
     </div>
   </div>
@@ -166,7 +165,7 @@
     <div class="services-grid">
       <div class="service-card">
         <!-- Save your best Jewelstone after photo as: images/card-jewelstone.jpg -->
-        <img class="service-card-img" src="images/card-jewelstone.jpg" width="800" height="600" alt="Jewelstone porch and stair resurfacing before and after in Toronto" loading="lazy" onerror="this.alt='Jewelstone Resurfacing'; this.style.background='linear-gradient(135deg,#252525,#383838)'">
+        <picture><source type="image/webp" srcset="images/card-jewelstone.webp"><img decoding="async" class="service-card-img" src="images/card-jewelstone.jpg" width="800" height="600" alt="Jewelstone porch and stair resurfacing before and after in Toronto" loading="lazy" onerror="this.alt='Jewelstone Resurfacing'; this.style.background='linear-gradient(135deg,#252525,#383838)'"></picture>
         <div class="service-card-body">
           <h3>Decorative Concrete & Design</h3>
           <p>We assess the surface, handle all structural repairs, then apply your choice of stone-pattern or stamped decorative coating in any color. Porches, stairs, walkways — built to last.</p>
@@ -175,7 +174,7 @@
       </div>
       <div class="service-card">
         <!-- Save your best microcement after photo as: images/card-microcement.jpg -->
-        <img class="service-card-img" src="images/card-microcement.jpg" width="800" height="440" alt="Luxury microcement floor installation Toronto" loading="lazy" onerror="this.alt='Microcement Floors & Walls'; this.style.background='linear-gradient(135deg,#252525,#383838)'">
+        <picture><source type="image/webp" srcset="images/card-microcement.webp"><img decoding="async" class="service-card-img" src="images/card-microcement.jpg" width="800" height="440" alt="Luxury microcement floor installation Toronto" loading="lazy" onerror="this.alt='Microcement Floors & Walls'; this.style.background='linear-gradient(135deg,#252525,#383838)'"></picture>
         <div class="service-card-body">
           <h3>Microcement</h3>
           <p>A seamless, ultra-modern finish for floors, walls, and feature surfaces. Applied directly over existing tile or concrete. Waterproof, durable, and stunning.</p>
@@ -184,7 +183,7 @@
       </div>
       <div class="service-card">
         <!-- Save pool deck after photo as: images/card-pool.jpg -->
-        <img class="service-card-img" src="images/card-pool.jpg" width="800" height="600" alt="Pool deck resurfacing with Jewelstone in Mississauga" loading="lazy" onerror="this.alt='Pool Deck Resurfacing'; this.style.background='linear-gradient(135deg,#252525,#383838)'">
+        <picture><source type="image/webp" srcset="images/card-pool.webp"><img decoding="async" class="service-card-img" src="images/card-pool.jpg" width="800" height="600" alt="Pool deck resurfacing with Jewelstone in Mississauga" loading="lazy" onerror="this.alt='Pool Deck Resurfacing'; this.style.background='linear-gradient(135deg,#252525,#383838)'"></picture>
         <div class="service-card-body">
           <h3>Pool Deck Resurfacing</h3>
           <p>Worn, stained, or faded pool decks get a complete transformation. Slip-resistant, UV-stable decorative coatings — properly prepped and sealed to handle Canadian weather for years.</p>
@@ -193,7 +192,7 @@
       </div>
       <div class="service-card">
         <!-- Save porch/patio after photo as: images/card-porch.jpg -->
-        <img class="service-card-img" src="images/card-porch.jpg" width="800" height="600" alt="Porch and patio resurfacing Toronto before and after" loading="lazy" onerror="this.alt='Porch & Patio Restoration'; this.style.background='linear-gradient(135deg,#252525,#383838)'">
+        <picture><source type="image/webp" srcset="images/card-porch.webp"><img decoding="async" class="service-card-img" src="images/card-porch.jpg" width="800" height="600" alt="Porch and patio resurfacing Toronto before and after" loading="lazy" onerror="this.alt='Porch & Patio Restoration'; this.style.background='linear-gradient(135deg,#252525,#383838)'"></picture>
         <div class="service-card-body">
           <h3>Porch & Patio Restoration</h3>
           <p>Cracked, spalling, or peeling concrete doesn't need to be replaced. We repair the damage and resurface with a fresh, long-lasting decorative finish.</p>
@@ -201,7 +200,7 @@
         </div>
       </div>
       <div class="service-card">
-        <img class="service-card-img" src="images/card-concrete.jpg" width="800" height="600" alt="Concrete restoration and coating GTA" loading="lazy" onerror="this.alt='Concrete Restoration'; this.style.background='linear-gradient(135deg,#252525,#383838)'">
+        <picture><source type="image/webp" srcset="images/card-concrete.webp"><img decoding="async" class="service-card-img" src="images/card-concrete.jpg" width="800" height="600" alt="Concrete restoration and coating GTA" loading="lazy" onerror="this.alt='Concrete Restoration'; this.style.background='linear-gradient(135deg,#252525,#383838)'"></picture>
         <div class="service-card-body">
           <h3>Concrete Restoration</h3>
           <p>We fill cracks, rebuild spalled edges, and apply protective coatings that bond directly to existing concrete. Restore strength and curb appeal in one step.</p>
@@ -493,7 +492,7 @@
     <h2>Your Porch Isn't Done —<br>It Just Needs Artisan Coat.</h2>
     <p>Book online, save time, and get a free estimate in no time. We serve Toronto, Mississauga, Brampton, Oakville, and surrounding GTA communities.</p>
     <div class="cta-buttons">
-      <a href="" onclick="Calendly.initPopupWidget({url:'https://calendly.com/artisancoat'});return false;" class="btn btn-gold">Book a Free Estimate</a>
+      <a href="https://calendly.com/artisancoat" onclick="return acBook()" class="btn btn-gold">Book a Free Estimate</a>
       <a href="tel:4168898273" class="btn btn-outline-white">Call 416-889-8273</a>
       <a href="https://wa.me/14168898273" class="btn btn-outline-white" target="_blank" rel="noopener">💬 WhatsApp</a>
     </div>
@@ -615,6 +614,11 @@
       <h2 class="section-title" id="blog-teaser-heading">Latest From the Blog</h2>
     </div>
     <div class="blog-teaser-grid">
+      <a class="blog-teaser-card" href="blog/stucco-resurfacing-vs-replacement-toronto.html">
+        <span class="blog-teaser-cat">Exterior Design</span>
+        <span class="blog-teaser-title">Can You Resurface Stucco Instead of Replacing It in Toronto?</span>
+        <span class="blog-teaser-more">Read the guide &rarr;</span>
+      </a>
       <a class="blog-teaser-card" href="blog/new-concrete-walkway-toronto.html">
         <span class="blog-teaser-cat">Exterior Design</span>
         <span class="blog-teaser-title">New Concrete Walkway in Toronto: 2026 Cost, Width &amp; Specs</span>
@@ -628,11 +632,6 @@
       <a class="blog-teaser-card" href="blog/microcement-products-explained-toronto.html">
         <span class="blog-teaser-cat">Products</span>
         <span class="blog-teaser-title">Microcement System Explained: Coats &amp; Sealers in Toronto</span>
-        <span class="blog-teaser-more">Read the guide &rarr;</span>
-      </a>
-      <a class="blog-teaser-card" href="blog/microcement-built-in-bench-shelves-toronto.html">
-        <span class="blog-teaser-cat">Interior Trends</span>
-        <span class="blog-teaser-title">Microcement Built-In Benches &amp; Shelves in Toronto (2026)</span>
         <span class="blog-teaser-more">Read the guide &rarr;</span>
       </a>
     </div>
@@ -661,7 +660,7 @@
   <div class="container">
     <div class="footer-grid">
       <div>
-        <img src="images/logo.png" alt="Artisan Coat" onerror="this.style.display='none'; this.nextElementSibling.style.display='block'">
+        <picture><source type="image/webp" srcset="images/logo.webp"><img decoding="async" width="400" height="199" src="images/logo.png" alt="Artisan Coat" onerror="this.style.display='none'; this.parentNode.nextElementSibling.style.display='block'"></picture>
         <div class="footer-brand-text" style="display:none">Artisan <span>Coat</span></div>
         <p class="footer-tagline">Surface Design — Interior & Exterior<br>Serving the Greater Toronto Area since 2012.</p>
         <div class="footer-socials">
@@ -740,8 +739,6 @@
   <img alt="Project photo">
 </div>
 
-<!-- Calendly popup widget JS -->
-<script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript" async></script>
 <script src="js/main.js"></script>
 
 <!-- Scroll to Top -->

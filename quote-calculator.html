@@ -25,7 +25,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
-  <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
+  <script>function acBook(){if(window.Calendly&&Calendly.initPopupWidget){Calendly.initPopupWidget({url:'https://calendly.com/artisancoat'});return false}acBook.go=1;acLoadCal();return false}function acLoadCal(){if(acLoadCal.d)return;acLoadCal.d=1;var l=document.createElement('link');l.rel='stylesheet';l.href='https://assets.calendly.com/assets/external/widget.css';document.head.appendChild(l);var s=document.createElement('script');s.src='https://assets.calendly.com/assets/external/widget.js';s.async=true;s.onload=function(){if(acBook.go){acBook.go=0;Calendly.initPopupWidget({url:'https://calendly.com/artisancoat'})}};s.onerror=function(){if(acBook.go)location.href='https://calendly.com/artisancoat'};document.head.appendChild(s)}['pointerover','touchstart','focusin'].forEach(function(e){document.addEventListener(e,function(v){if(v.target.closest&&v.target.closest('[onclick*="acBook"]'))acLoadCal()},{passive:true})});window.addEventListener('load',function(){setTimeout(acLoadCal,1500)});</script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -115,7 +115,7 @@
 <nav class="nav">
   <div class="nav-inner">
     <a href="/" class="nav-logo">
-      <img src="images/logo.png" alt="Artisan Coat" onerror="this.style.display='none'; this.nextElementSibling.style.display='block'">
+      <picture><source type="image/webp" srcset="images/logo.webp"><img decoding="async" width="400" height="199" src="images/logo.png" alt="Artisan Coat" onerror="this.style.display='none'; this.parentNode.nextElementSibling.style.display='block'"></picture>
       <span class="nav-logo-text" style="display:none">Artisan <span>Coat</span></span>
     </a>
     <ul class="nav-links">
@@ -126,7 +126,7 @@
       <li><a href="/blog/">Blog</a></li>
       <li><a href="contact.html">Contact</a></li>
     </ul>
-    <a href="" onclick="Calendly.initPopupWidget({url:'https://calendly.com/artisancoat'});return false;" class="btn btn-gold nav-cta">Free Estimate</a>
+    <a href="https://calendly.com/artisancoat" onclick="return acBook()" class="btn btn-gold nav-cta">Free Estimate</a>
     <button class="nav-toggle" aria-label="Open menu"><span></span><span></span><span></span></button>
   </div>
   <div class="nav-mobile">
@@ -216,7 +216,7 @@
         <div class="result-meta" id="result-meta"></div>
         <p style="color:#bbb; font-size:0.9rem; line-height:1.7; max-width:480px; margin:14px auto 0;">This is a ballpark based on 2026 GTA pricing. Final quote requires a quick in-person measure of your surface.</p>
         <div class="result-cta">
-          <a href="" onclick="Calendly.initPopupWidget({url:'https://calendly.com/artisancoat'});return false;" class="btn btn-gold">Book Free In-Person Estimate</a>
+          <a href="https://calendly.com/artisancoat" onclick="return acBook()" class="btn btn-gold">Book Free In-Person Estimate</a>
           <a href="https://wa.me/14168898273" class="btn btn-outline-white" target="_blank" rel="noopener">💬 WhatsApp Us</a>
         </div>
       </div>
@@ -228,7 +228,7 @@
     <h2 style="font-family:'Cormorant Garamond',serif; font-size:1.7rem; font-weight:600; text-align:center; margin:64px 0 16px;">How the Calculator Works</h2>
     <p style="text-align:center; color:#666; line-height:1.7; max-width:680px; margin:0 auto 24px;">We multiply your surface area by our base 2026 per-sq-ft rate for your service, then adjust up or down based on finish tier and existing surface condition. The output is a fair price range — what you'd actually see on your in-person quote, give or take 10–15% for site-specific details.</p>
 
-    <p style="text-align:center; color:#666; margin-top:32px;">Want a more accurate number? <a href="" onclick="Calendly.initPopupWidget({url:'https://calendly.com/artisancoat'});return false;">Book a free in-person estimate</a> or <a href="https://wa.me/14168898273">WhatsApp a few photos</a> of your surface.</p>
+    <p style="text-align:center; color:#666; margin-top:32px;">Want a more accurate number? <a href="https://calendly.com/artisancoat" onclick="return acBook()">Book a free in-person estimate</a> or <a href="https://wa.me/14168898273">WhatsApp a few photos</a> of your surface.</p>
 
   </div>
 </section>
@@ -237,7 +237,7 @@
   <div class="container">
     <div class="footer-grid">
       <div>
-        <img src="images/logo.png" alt="Artisan Coat" onerror="this.style.display='none'; this.nextElementSibling.style.display='block'">
+        <picture><source type="image/webp" srcset="images/logo.webp"><img decoding="async" width="400" height="199" src="images/logo.png" alt="Artisan Coat" onerror="this.style.display='none'; this.parentNode.nextElementSibling.style.display='block'"></picture>
         <div class="footer-brand-text" style="display:none">Artisan <span>Coat</span></div>
         <p class="footer-tagline">Surface Design — Interior & Exterior<br>Serving the Greater Toronto Area.</p>
         <div class="footer-socials"><a href="https://www.facebook.com/share/14WhQhoxmxh/?mibextid=wwXIfr" class="social-btn" aria-label="Facebook" target="_blank" rel="noopener">fb</a>
@@ -286,7 +286,6 @@
   <a href="https://wa.me/14168898273" class="mcb-wa" target="_blank" rel="noopener">💬 WhatsApp</a>
 </div>
 
-<script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript" async></script>
 <script src="js/main.js"></script>
 
 <button class="scroll-top" id="scrollTop" aria-label="Back to top">

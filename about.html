@@ -26,8 +26,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
-  <!-- Calendly popup widget -->
-  <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
+  <script>function acBook(){if(window.Calendly&&Calendly.initPopupWidget){Calendly.initPopupWidget({url:'https://calendly.com/artisancoat'});return false}acBook.go=1;acLoadCal();return false}function acLoadCal(){if(acLoadCal.d)return;acLoadCal.d=1;var l=document.createElement('link');l.rel='stylesheet';l.href='https://assets.calendly.com/assets/external/widget.css';document.head.appendChild(l);var s=document.createElement('script');s.src='https://assets.calendly.com/assets/external/widget.js';s.async=true;s.onload=function(){if(acBook.go){acBook.go=0;Calendly.initPopupWidget({url:'https://calendly.com/artisancoat'})}};s.onerror=function(){if(acBook.go)location.href='https://calendly.com/artisancoat'};document.head.appendChild(s)}['pointerover','touchstart','focusin'].forEach(function(e){document.addEventListener(e,function(v){if(v.target.closest&&v.target.closest('[onclick*="acBook"]'))acLoadCal()},{passive:true})});</script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -179,7 +178,7 @@
 <nav class="nav">
   <div class="nav-inner">
     <a href="/" class="nav-logo">
-      <img src="images/logo.png" alt="Artisan Coat" onerror="this.style.display='none'; this.nextElementSibling.style.display='block'">
+      <picture><source type="image/webp" srcset="images/logo.webp"><img decoding="async" width="400" height="199" src="images/logo.png" alt="Artisan Coat" onerror="this.style.display='none'; this.parentNode.nextElementSibling.style.display='block'"></picture>
       <span class="nav-logo-text" style="display:none">Artisan <span>Coat</span></span>
     </a>
     <ul class="nav-links">
@@ -190,7 +189,7 @@
       <li><a href="/blog/">Blog</a></li>
       <li><a href="contact.html">Contact</a></li>
     </ul>
-    <a href="" onclick="Calendly.initPopupWidget({url:'https://calendly.com/artisancoat'});return false;" class="btn btn-gold nav-cta">Free Estimate</a>
+    <a href="https://calendly.com/artisancoat" onclick="return acBook()" class="btn btn-gold nav-cta">Free Estimate</a>
     <button class="nav-toggle" aria-label="Open menu">
       <span></span><span></span><span></span>
     </button>
@@ -228,7 +227,7 @@
     <div class="about-grid">
       <div class="about-img">
         <!-- Save craftsman application photo as images/microcement-craftsman-toronto.jpg -->
-        <img src="images/microcement-craftsman-toronto.jpg" alt="Artisan Coat craftsman hand-applying microcement surface" loading="lazy" onerror="this.style.background='linear-gradient(135deg,#252525,#333)'; this.style.minHeight='500px'">
+        <picture><source type="image/webp" srcset="images/microcement-craftsman-toronto.webp"><img decoding="async" width="1000" height="1285" src="images/microcement-craftsman-toronto.jpg" alt="Artisan Coat craftsman hand-applying microcement surface" loading="lazy" onerror="this.style.background='linear-gradient(135deg,#252525,#333)'; this.style.minHeight='500px'"></picture>
       </div>
       <div class="about-content">
         <span class="eyebrow">Our Story</span>
@@ -320,7 +319,7 @@
     </div>
     <div class="ba-grid">
       <div style="background: var(--white); border-radius: 3px; overflow: hidden; box-shadow: 0 4px 24px rgba(0,0,0,0.08);">
-        <img src="images/jewelstone-coating-concrete-toronto.jpg" alt="Jewelstone decorative surface resurfacing GTA" loading="lazy" style="width:100%; height:260px; object-fit:cover;" onerror="this.style.background='linear-gradient(135deg,#252525,#333)'; this.style.display='block'">
+        <picture><source type="image/webp" srcset="images/jewelstone-coating-concrete-toronto.webp"><img decoding="async" width="1000" height="1250" src="images/jewelstone-coating-concrete-toronto.jpg" alt="Jewelstone decorative surface resurfacing GTA" loading="lazy" style="width:100%; height:260px; object-fit:cover;" onerror="this.style.background='linear-gradient(135deg,#252525,#333)'; this.style.display='block'"></picture>
         <div style="padding: 32px;">
           <span class="eyebrow">Exterior</span>
           <h3 style="font-family:var(--font-heading); font-size:1.9rem; font-weight:600; margin-bottom:14px;">Decorative Concrete & Design</h3>
@@ -329,7 +328,7 @@
         </div>
       </div>
       <div style="background: var(--white); border-radius: 3px; overflow: hidden; box-shadow: 0 4px 24px rgba(0,0,0,0.08);">
-        <img src="images/microcement-kitchen-toronto.jpg" alt="Microcement seamless floor installation Toronto" loading="lazy" style="width:100%; height:260px; object-fit:cover;" onerror="this.style.background='linear-gradient(135deg,#252525,#333)'; this.style.display='block'">
+        <picture><source type="image/webp" srcset="images/microcement-kitchen-toronto.webp"><img decoding="async" width="1000" height="735" src="images/microcement-kitchen-toronto.jpg" alt="Microcement seamless floor installation Toronto" loading="lazy" style="width:100%; height:260px; object-fit:cover;" onerror="this.style.background='linear-gradient(135deg,#252525,#333)'; this.style.display='block'"></picture>
         <div style="padding: 32px;">
           <span class="eyebrow">Interior & Exterior</span>
           <h3 style="font-family:var(--font-heading); font-size:1.9rem; font-weight:600; margin-bottom:14px;">Microcement</h3>
@@ -364,7 +363,7 @@
     <h2>Ready to See What We Can Do<br>With Your Surface?</h2>
     <p>Book a free, no-obligation on-site estimate. We'll assess your surface and give you a clear recommendation — and a honest price.</p>
     <div class="cta-buttons">
-      <a href="" onclick="Calendly.initPopupWidget({url:'https://calendly.com/artisancoat'});return false;" class="btn btn-gold">Book Your Free Estimate</a>
+      <a href="https://calendly.com/artisancoat" onclick="return acBook()" class="btn btn-gold">Book Your Free Estimate</a>
       <a href="tel:4168898273" class="btn btn-outline-white">Call 416-889-8273</a>
     </div>
   </div>
@@ -375,7 +374,7 @@
   <div class="container">
     <div class="footer-grid">
       <div>
-        <img src="images/logo.png" alt="Artisan Coat" onerror="this.style.display='none'; this.nextElementSibling.style.display='block'">
+        <picture><source type="image/webp" srcset="images/logo.webp"><img decoding="async" width="400" height="199" src="images/logo.png" alt="Artisan Coat" onerror="this.style.display='none'; this.parentNode.nextElementSibling.style.display='block'"></picture>
         <div class="footer-brand-text" style="display:none">Artisan <span>Coat</span></div>
         <p class="footer-tagline">Surface Design — Interior & Exterior<br>Serving the Greater Toronto Area.</p>
         <div class="footer-socials">
@@ -426,8 +425,6 @@
 </div>
 <div class="lightbox"><span class="lightbox-close">&times;</span><img alt="Enlarged project photo — Artisan Coat surface resurfacing GTA"></div>
 <script src="js/main.js"></script>
-<!-- Calendly popup widget JS -->
-<script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript" async></script>
 
 <!-- Scroll to Top -->
 <button class="scroll-top" id="scrollTop" aria-label="Back to top">
