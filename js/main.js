@@ -185,3 +185,48 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     }
   }, true);
 })();
+
+/* ── Scroll reveal + before/after intro sweep ─────────────── */
+(function () {
+  if (!('IntersectionObserver' in window)) return;
+  if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var sel = '.section-header > *, .service-card, .why-item, .step, .testimonial-card, .faq-item, .area-tag, .ba-tabs, .ba-frame, .calc-band-inner > *, .gallery-item, .stat-box, .blog-card, .post-card, article h2, .about-content > *';
+  var els = document.querySelectorAll(sel);
+  if (!els.length) return;
+  document.documentElement.classList.add('ac-anim');
+  var groups = new Map();
+  els.forEach(function (el) {
+    if (el.closest('.hero')) return;
+    el.classList.add('rv');
+    var p = el.parentNode, i = groups.get(p) || 0;
+    groups.set(p, i + 1);
+    el.style.setProperty('--d', Math.min(i, 6) * 0.08 + 's');
+  });
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (!e.isIntersecting) return;
+      e.target.classList.add('in');
+      io.unobserve(e.target);
+      if (e.target.classList.contains('ba-frame')) sweep(e.target);
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+  document.querySelectorAll('.rv').forEach(function (el) { io.observe(el); });
+  // anything already on screen or above it shows straight away
+  setTimeout(function () {
+    document.querySelectorAll('.rv:not(.in)').forEach(function (el) {
+      if (el.getBoundingClientRect().top < innerHeight) el.classList.add('in');
+    });
+  }, 60);
+  function sweep(f) {
+    var r = f.querySelector('.ba-range'); if (!r) return;
+    var set = function (v) { f.style.setProperty('--pos', v + '%'); r.value = v; };
+    f.classList.add('ac-sweep');
+    var t = [setTimeout(function () { set(85); }, 500),
+      setTimeout(function () { set(15); }, 1700),
+      setTimeout(function () { set(50); }, 2900),
+      setTimeout(function () { f.classList.remove('ac-sweep'); }, 4100)];
+    var stop = function () { t.forEach(clearTimeout); f.classList.remove('ac-sweep'); };
+    r.addEventListener('pointerdown', stop, { once: true });
+    r.addEventListener('keydown', stop, { once: true });
+  }
+})();
