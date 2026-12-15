@@ -29,7 +29,7 @@ CURATED = {
         'dark-microcement-bathroom-toronto', 'microcement-range-hood-toronto']),
     'concrete-repair-toronto.html': ('Repair Guides', [
         'concrete-crack-repair-toronto', 'efflorescence-concrete-repair-toronto',
-        'failed-concrete-coating-repair-gta', 'can-you-resurface-cracked-concrete-toronto']),
+        'spalling-concrete-repair-toronto', 'can-you-resurface-cracked-concrete-toronto']),
     'driveway-resurfacing-toronto.html': ('Driveway Guides', [
         'new-concrete-driveway-toronto', 'exposed-aggregate-overlay-toronto',
         'stamped-concrete-toronto', 'ice-melt-safe-for-concrete-toronto']),
