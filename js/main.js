@@ -3,22 +3,29 @@
    ============================================================ */
 
 // ── NAV SCROLL EFFECT ────────────────────────────────────────
+// Adds .scrolled once the page moves, which turns on the frosted-glass menu.
 const nav = document.querySelector('.nav');
-window.addEventListener('scroll', () => {
-  if (nav) nav.classList.toggle('scrolled', window.scrollY > 40);
-});
+const reduceMotion = !!(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches);
+if (nav) {
+  const setScrolled = () => nav.classList.toggle('scrolled', window.scrollY > 40);
+  window.addEventListener('scroll', setScrolled, { passive: true });
+  setScrolled();
+}
 
-// ── MOBILE NAV TOGGLE ────────────────────────────────────────
+// ── MOBILE NAV TOGGLE (animated drop-down) ───────────────────
 const toggle = document.querySelector('.nav-toggle');
 const mobileNav = document.querySelector('.nav-mobile');
 if (toggle && mobileNav) {
-  toggle.addEventListener('click', function () {
-    const isOpen = mobileNav.style.display === 'block';
-    mobileNav.style.display = isOpen ? 'none' : 'block';
-    const spans = this.querySelectorAll('span');
-    spans[0].style.transform = isOpen ? '' : 'rotate(45deg) translate(5px, 5px)';
-    spans[1].style.opacity  = isOpen ? '' : '0';
-    spans[2].style.transform = isOpen ? '' : 'rotate(-45deg) translate(5px, -5px)';
+  const setMenu = open => {
+    mobileNav.classList.toggle('open', open);
+    toggle.classList.toggle('open', open);
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  };
+  toggle.addEventListener('click', () => setMenu(!mobileNav.classList.contains('open')));
+  mobileNav.addEventListener('click', e => { if (e.target.closest('a')) setMenu(false); });
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && mobileNav.classList.contains('open')) { setMenu(false); toggle.focus(); }
   });
 }
 
@@ -100,15 +107,37 @@ if (lightbox) lightbox.addEventListener('click', e => { if (e.target === lightbo
 document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLightbox(); });
 
 // ── SMOOTH ANCHOR SCROLL ─────────────────────────────────────
+// Glides to on-page sections; jumps instantly for visitors who turn motion off.
 document.querySelectorAll('a[href^="#"]').forEach(anchor => {
   anchor.addEventListener('click', e => {
-    const target = document.querySelector(anchor.getAttribute('href'));
+    const id = anchor.getAttribute('href');
+    if (!id || id.length < 2) return;
+    let target = null;
+    try { target = document.querySelector(id); } catch (err) { return; }
     if (target) {
       e.preventDefault();
-      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      target.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' });
+      if (history.replaceState) history.replaceState(null, '', id);
     }
   });
 });
+
+// ── BACK-TO-TOP BUTTON ───────────────────────────────────────
+// Some pages already have one with its own script; add it to the rest.
+(function () {
+  if (document.querySelector('.scroll-top')) return;
+  const b = document.createElement('button');
+  b.className = 'scroll-top';
+  b.type = 'button';
+  b.setAttribute('aria-label', 'Back to top');
+  b.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="18 15 12 9 6 15"></polyline></svg>';
+  document.body.appendChild(b);
+  let ticking = false;
+  const update = () => { b.classList.toggle('visible', window.scrollY > 400); ticking = false; };
+  window.addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
+  b.addEventListener('click', () => window.scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' }));
+  update();
+})();
 
 // ── LEAD TRACKING (GA4 + Google Ads) ─────────────────────────
 (function () {
@@ -190,7 +219,7 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 (function () {
   if (!('IntersectionObserver' in window)) return;
   if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-  var sel = '.section-header > *, .service-card, .why-item, .step, .testimonial-card, .faq-item, .area-tag, .ba-tabs, .ba-frame, .calc-band-inner > *, .gallery-item, .stat-box, .blog-card, .post-card, article h2, .about-content > *';
+  var sel = '.section-header > *, .service-card, .why-item, .step, .testimonial-card, .faq-item, .area-tag, .ba-tabs, .ba-frame, .calc-band-inner > *, .gallery-item, .stat-box, .blog-card, .post-card, article h2, .about-content > *, .split-row, .blog-teaser-card, details.cr-faq, .cr-guide h2';
   var els = document.querySelectorAll(sel);
   if (!els.length) return;
   document.documentElement.classList.add('ac-anim');

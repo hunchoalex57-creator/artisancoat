@@ -25,7 +25,8 @@
 
 /* ── RESET ─────────────────────────────────────────────────── */
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-html { scroll-behavior: smooth; }
+html { scroll-padding-top: 88px; }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
 body {
   font-family: var(--font-body);
   background: var(--off-white);
@@ -128,7 +129,15 @@ button { border: none; background: none; cursor: pointer; font-family: inherit; 
 .nav-mobile {
   display: none; background: var(--dark);
   border-top: 1px solid rgba(255,255,255,0.06);
-  padding: 12px 24px 20px;
+  padding: 0 24px;
+  max-height: 0; overflow: hidden; opacity: 0; visibility: hidden;
+  transform: translateY(-8px);
+  transition: max-height .35s cubic-bezier(.2,.7,.2,1), padding .35s ease, opacity .25s ease, transform .35s cubic-bezier(.2,.7,.2,1), visibility 0s linear .35s;
+}
+.nav-mobile.open {
+  max-height: calc(100vh - 72px); overflow-y: auto; opacity: 1; visibility: visible;
+  transform: none; padding: 12px 24px 20px;
+  transition: max-height .35s cubic-bezier(.2,.7,.2,1), padding .35s ease, opacity .25s ease, transform .35s cubic-bezier(.2,.7,.2,1), visibility 0s;
 }
 .nav-mobile a {
   display: block; padding: 13px 0; font-size: 0.88rem; font-weight: 500;
@@ -606,6 +615,7 @@ button { border: none; background: none; cursor: pointer; font-family: inherit; 
   .section-header { margin-bottom: 40px; }
   .nav-links, .nav-cta { display: none; }
   .nav-toggle { display: flex; }
+  .nav-mobile { display: block; }
   .hero-content { padding: 110px 24px 100px; }
   .services-grid { grid-template-columns: 1fr; }
   .why-grid { grid-template-columns: 1fr; gap: 28px; }
@@ -833,3 +843,61 @@ details.cr-faq p { margin-top: 12px; }
   .bd-duo.is-in .bd-arrow { animation-name: bdPopM; }
   @keyframes bdPopM { from { opacity: 0; transform: rotate(90deg) scale(.4); } to { opacity: 1; transform: rotate(90deg); } }
 }
+
+/* ── SITE EFFECTS (Dec 2026) ───────────────────────────────── */
+/* Frosted-glass menu once the page scrolls; solid dark where blur isn't supported */
+@supports ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) {
+  .nav { transition: box-shadow var(--ease), background-color .3s ease; }
+  .nav.scrolled {
+    background: rgba(20,20,20,0.78);
+    -webkit-backdrop-filter: blur(14px) saturate(160%);
+    backdrop-filter: blur(14px) saturate(160%);
+  }
+  .nav.scrolled .nav-mobile { background: transparent; }
+}
+
+/* Hamburger turns into an X */
+.nav-toggle span { transform-origin: center; }
+.nav-toggle.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+.nav-toggle.open span:nth-child(2) { opacity: 0; }
+.nav-toggle.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+/* Hover and tap feedback */
+.nav-links a:not(.btn) { position: relative; border-bottom-color: transparent !important; }
+.nav-links a:not(.btn)::after {
+  content: ""; position: absolute; left: 0; right: 0; bottom: -2px; height: 2px;
+  background: var(--gold); transform: scaleX(0); transform-origin: center;
+  transition: transform .28s cubic-bezier(.2,.7,.2,1);
+}
+.nav-links a:hover::after, .nav-links a.active::after, .nav-links a:focus-visible::after { transform: scaleX(1); }
+.nav-mobile a:not(.btn) { transition: color .2s ease, padding-left .2s ease; }
+.nav-mobile a:not(.btn):hover, .nav-mobile a:not(.btn):focus-visible { padding-left: 6px; }
+.footer-links a { transition: color .2s ease, padding-left .2s ease; }
+.footer-links a:hover { padding-left: 4px; }
+.blog-teaser-card { transition: transform .3s ease, box-shadow .3s ease; }
+@media (hover: hover) {
+  .blog-teaser-card:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
+}
+.mobile-cta-bar a { transition: transform .15s ease; }
+.btn:active, .mobile-cta-bar a:active, .scroll-top:active, .wa-float:active { transform: scale(0.96); }
+.btn:focus-visible, .nav-links a:focus-visible, .nav-mobile a:focus-visible, .scroll-top:focus-visible, .nav-toggle:focus-visible, details.cr-faq summary:focus-visible, .faq-question:focus-visible {
+  outline: 2px solid var(--gold); outline-offset: 3px;
+}
+
+/* Back-to-top arrow nudges up on hover */
+.scroll-top svg { transition: stroke .2s ease, transform .2s ease; }
+.scroll-top:hover svg { transform: translateY(-2px); }
+
+/* FAQ drop-downs open smoothly */
+@keyframes acDrop { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: none; } }
+details.cr-faq summary::after { transition: transform .25s ease; }
+details.cr-faq[open] summary::after { transform: rotate(180deg); }
+
+@media (prefers-reduced-motion: no-preference) {
+  details.cr-faq[open] > :not(summary) { animation: acDrop .3s cubic-bezier(.2,.7,.2,1); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .nav-mobile, .nav-mobile.open, .nav-toggle span, .nav-links a::after, .scroll-top, .scroll-top svg, .btn { transition: none !important; }
+  .btn:active { transform: none; }
+}
+@media (min-width: 769px) { .nav-mobile { display: none !important; } }
