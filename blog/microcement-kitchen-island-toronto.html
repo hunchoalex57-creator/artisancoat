@@ -726,7 +726,7 @@
 <script>
   const btn = document.getElementById('scrollTop');
   window.addEventListener('scroll', () => { btn.classList.toggle('visible', window.scrollY > 400); });
-  btn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+  btn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }));
 </script>
 </body>
 </html>

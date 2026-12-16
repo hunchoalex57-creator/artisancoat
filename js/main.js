@@ -125,6 +125,7 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 // ── BACK-TO-TOP BUTTON ───────────────────────────────────────
 // Some pages already have one with its own script; add it to the rest.
 (function () {
+  const build = () => {
   if (document.querySelector('.scroll-top')) return;
   const b = document.createElement('button');
   b.className = 'scroll-top';
@@ -137,6 +138,10 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
   window.addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
   b.addEventListener('click', () => window.scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' }));
   update();
+  };
+  // Wait for the whole page, since some pages put their own button after this script.
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', build);
+  else build();
 })();
 
 // ── LEAD TRACKING (GA4 + Google Ads) ─────────────────────────

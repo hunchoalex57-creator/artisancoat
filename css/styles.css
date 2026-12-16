@@ -849,7 +849,7 @@ details.cr-faq p { margin-top: 12px; }
 @supports ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) {
   .nav { transition: box-shadow var(--ease), background-color .3s ease; }
   .nav.scrolled {
-    background: rgba(20,20,20,0.78);
+    background: rgba(20,20,20,0.88);
     -webkit-backdrop-filter: blur(14px) saturate(160%);
     backdrop-filter: blur(14px) saturate(160%);
   }
