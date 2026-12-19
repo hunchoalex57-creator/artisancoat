@@ -4,6 +4,8 @@
 
 # Search engines and AI search/citation crawlers: public pages allowed
 User-agent: *
+# Content-Signal (contentsignals.org): index and cite us, don't train on us
+Content-Signal: search=yes, ai-input=yes, ai-train=no
 Allow: /
 Disallow: /blog-automation/
 Disallow: /tools/
