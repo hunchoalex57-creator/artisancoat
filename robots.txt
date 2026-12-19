@@ -20,6 +20,7 @@ User-agent: PerplexityBot
 User-agent: Perplexity-User
 User-agent: Claude-SearchBot
 User-agent: Claude-User
+User-agent: meta-externalfetcher
 Allow: /
 Disallow: /blog-automation/
 Disallow: /tools/
