@@ -218,6 +218,24 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
       track('booking_click', { method: 'calendly' });
     }
   }, true);
+
+  // Visits that arrive from an AI assistant (ChatGPT, Perplexity, Copilot, Gemini, Claude)
+  try {
+    var AI_HOSTS = {
+      'chatgpt.com': 'chatgpt', 'chat.openai.com': 'chatgpt',
+      'perplexity.ai': 'perplexity', 'www.perplexity.ai': 'perplexity',
+      'copilot.microsoft.com': 'copilot', 'gemini.google.com': 'gemini',
+      'claude.ai': 'claude'
+    };
+    var refHost = document.referrer ? new URL(document.referrer).hostname : '';
+    var aiSrc = AI_HOSTS[refHost] || '';
+    var utm = (new URLSearchParams(location.search).get('utm_source') || '').toLowerCase();
+    if (!aiSrc && /chatgpt|openai|perplexity|copilot|gemini|claude/.test(utm)) aiSrc = utm;
+    if (aiSrc && !sessionStorage.getItem('ac_ai_ref')) {
+      sessionStorage.setItem('ac_ai_ref', '1');
+      track('ai_referral', { ai_source: aiSrc, landing_page: location.pathname });
+    }
+  } catch (err) {}
 })();
 
 /* ── Scroll reveal + before/after intro sweep ─────────────── */
